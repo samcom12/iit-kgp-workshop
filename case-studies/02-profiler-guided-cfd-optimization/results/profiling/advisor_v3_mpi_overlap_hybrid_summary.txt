@@ -1,0 +1,35 @@
+advisor:   0 % done                                                            
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+Summary Data version="1.1.0"
+
+Below are the most time-consuming functions.
+
+                   Function                             Source Location           CPU Time   
+__________________________________________________________________________________________
+                                           main   v3_mpi_overlap_hybrid.cpp:928         0s
+        (anonymous namespace)::fused_box_thread   v3_mpi_overlap_hybrid.cpp:515     0.560s
+     (anonymous namespace)::compute_yflux_slice     v3_mpi_overlap_hybrid.cpp:0     0.290s
+        (anonymous namespace)::fused_box_thread     v3_mpi_overlap_hybrid.cpp:0     1.470s
+(anonymous namespace)::compute_interior_overlap   v3_mpi_overlap_hybrid.cpp:613     0.050s
+
+
+Collection Details
+
+	Survey:	
+
+
+	Suitability:	
+		Not collected.
+
+
+	Dependencies:	
+		Not collected.
+
+
+
+Platform Information
+
+
+advisor: The report is saved in '/tmp/adv_v3_mpi_overlap_hybrid_190017/advisor-summary.txt'.

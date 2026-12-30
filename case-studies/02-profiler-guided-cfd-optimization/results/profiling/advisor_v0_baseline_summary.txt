@@ -1,0 +1,35 @@
+advisor:   0 % done                                                            
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+Summary Data version="1.1.0"
+
+Below are the most time-consuming functions.
+
+             Function                  Source Location      CPU Time   
+____________________________________________________________________
+                               main   v0_baseline.cpp:463         0s
+(anonymous namespace)::compute_flux   v0_baseline.cpp:324     1.120s
+(anonymous namespace)::compute_flux     v0_baseline.cpp:0         0s
+(anonymous namespace)::compute_flux     v0_baseline.cpp:0     0.710s
+(anonymous namespace)::compute_flux   v0_baseline.cpp:295         0s
+
+
+Collection Details
+
+	Survey:	
+
+
+	Suitability:	
+		Not collected.
+
+
+	Dependencies:	
+		Not collected.
+
+
+
+Platform Information
+
+
+advisor: The report is saved in '/tmp/adv_v0_baseline_190017/advisor-summary.txt'.

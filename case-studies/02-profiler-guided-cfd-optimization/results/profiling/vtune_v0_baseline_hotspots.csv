@@ -1,0 +1,20 @@
+vtune: Using result path `/tmp/vt_v0_baseline_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions 50 % Finalizing results                               vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Function,CPU Time,CPU Time:Effective Time,CPU Time:Spin Time,CPU Time:Spin Time:MPI Busy Wait Time,CPU Time:Spin Time:Other,CPU Time:Overhead Time,CPU Time:Overhead Time:Other,Module,Function (Full),Source File,Start Address
+(anonymous namespace)::hllc_flux_branch,2.249870,2.249870,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::hllc_flux_branch(double, double, double, double, double, double, double, double, double&, double&, double&, double&)",v0_baseline.cpp,0x4061c0
+(anonymous namespace)::compute_flux,1.959871,1.959871,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::compute_flux(aero::CartDomain const&, std::vector<(anonymous namespace)::Cell, std::allocator<(anonymous namespace)::Cell>>&)",v0_baseline.cpp,0x4057c0
+(anonymous namespace)::reconstruct_muscl,1.050331,1.050331,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::reconstruct_muscl(aero::CartDomain const&, std::vector<(anonymous namespace)::Cell, std::allocator<(anonymous namespace)::Cell>>&)",v0_baseline.cpp,0x4053d0
+(anonymous namespace)::update_state,0.470012,0.470012,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::update_state(aero::CartDomain const&, std::vector<(anonymous namespace)::Cell, std::allocator<(anonymous namespace)::Cell>>&, double, int)",v0_baseline.cpp,0x405cc0
+(anonymous namespace)::compute_primitives,0.410031,0.410031,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::compute_primitives(aero::CartDomain const&, std::vector<(anonymous namespace)::Cell, std::allocator<(anonymous namespace)::Cell>>&)",v0_baseline.cpp,0x405300
+(anonymous namespace)::compute_dt_and_barrier,0.209945,0.209945,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::compute_dt_and_barrier(aero::CartDomain const&, std::vector<(anonymous namespace)::Cell, std::allocator<(anonymous namespace)::Cell>> const&, double, double&)",v0_baseline.cpp,0x404290
+PMPI_Init,0.180000,0.180000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Init,c_binding.c,0x1d6320
+main,0.119962,0.119962,0.0,0.0,0.0,0.0,0.0,v0_baseline,main,v0_baseline.cpp,0x4026d0
+(anonymous namespace)::exchange_halo_blocking,0.039993,0.039993,0.0,0.0,0.0,0.0,0.0,v0_baseline,"(anonymous namespace)::exchange_halo_blocking(aero::CartDomain const&, std::vector<(anonymous namespace)::Cell, std::allocator<(anonymous namespace)::Cell>>&)",v0_baseline.cpp,0x4044e0
+__intel_avx_rep_memset,0.020000,0.020000,0.0,0.0,0.0,0.0,0.0,v0_baseline,__intel_avx_rep_memset,[Unknown],0x40bb70
+PMPI_Barrier,0.019994,0.019994,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Barrier,c_binding.c,0x160d70
+PMPI_Sendrecv,0.019992,0.010000,0.009992,0.009992,0.0,0.0,0.0,libmpi.so.12,PMPI_Sendrecv,c_binding.c,0x238570
+PMPI_Cart_create,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Cart_create,c_binding.c,0x2b1b30
+sscanf,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,sscanf,[Unknown],0x5bff0
+syscall,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,syscall,[Unknown],0x1087d0
+cfree,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,cfree,[Unknown],0x9b3c0
+PMPI_Allreduce,0.009999,0.009999,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Allreduce,c_binding.c,0x153520
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            

@@ -1,0 +1,102 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190506
+SLURM_JOB_NAME = naca0012_aoa_fix
+SLURM_JOB_NODELIST = cbcn0244
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 1156688
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 48
+SLURM_TASK_PID = 1156688
+==========================================
+>>> Running fixed AoA idx=0
+Uinlet          ( 260 0 0 );
+internalField   uniform ( 260 0 0 );
+freestreamValue uniform ( 260 0 0 );
+value           uniform ( 260 0 0 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( 0 0 1 );
+dragDir         ( 1 0 0 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 0 deg | U = (260.000000, 0, 0.000000) ===
+AoA result: {'aoa_deg': '0.0', 'Cl': '0.003435', 'Cd': '0.007719', 'L_over_D': '0.4451', 'CmPitch': '-0.001446', 'Ma_max': '1.0823', 'yplus_avg': '106.33', 'iters': 600, 'exec_time_s': '40.800'}
+=== AoA = 0 deg completed ===
+>>> Running fixed AoA idx=1
+Uinlet          ( 259.842 0 9.07387 );
+internalField   uniform ( 259.842 0 9.07387 );
+freestreamValue uniform ( 259.842 0 9.07387 );
+value           uniform ( 259.842 0 9.07387 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.034899 0 0.999391 );
+dragDir         ( 0.999391 0 0.034899 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 2 deg | U = (259.841615, 0, 9.073869) ===
+AoA result: {'aoa_deg': '2.0', 'Cl': '0.218749', 'Cd': '0.012754', 'L_over_D': '17.1511', 'CmPitch': '0.006204', 'Ma_max': '1.2463', 'yplus_avg': '129.32', 'iters': 600, 'exec_time_s': '41.160'}
+=== AoA = 2 deg completed ===
+>>> Running fixed AoA idx=2
+Uinlet          ( 259.367 0 18.1367 );
+internalField   uniform ( 259.367 0 18.1367 );
+freestreamValue uniform ( 259.367 0 18.1367 );
+value           uniform ( 259.367 0 18.1367 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.069756 0 0.997564 );
+dragDir         ( 0.997564 0 0.069756 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 4 deg | U = (259.366653, 0, 18.136683) ===
+AoA result: {'aoa_deg': '4.0', 'Cl': '0.452122', 'Cd': '0.029664', 'L_over_D': '15.2413', 'CmPitch': '0.010122', 'Ma_max': '1.5575', 'yplus_avg': '177.96', 'iters': 600, 'exec_time_s': '35.990'}
+=== AoA = 4 deg completed ===
+>>> Running fixed AoA idx=3
+Uinlet          ( 258.576 0 27.1774 );
+internalField   uniform ( 258.576 0 27.1774 );
+freestreamValue uniform ( 258.576 0 27.1774 );
+value           uniform ( 258.576 0 27.1774 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.104528 0 0.994522 );
+dragDir         ( 0.994522 0 0.104528 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 6 deg | U = (258.575693, 0, 27.177400) ===
+AoA result: {'aoa_deg': '6.0', 'Cl': '0.622388', 'Cd': '0.063126', 'L_over_D': '9.8595', 'CmPitch': '0.013397', 'Ma_max': '3.9191', 'yplus_avg': '332.28', 'iters': 600, 'exec_time_s': '37.100'}
+=== AoA = 6 deg completed ===
+>>> Running fixed AoA idx=4
+Uinlet          ( 257.47 0 36.185 );
+internalField   uniform ( 257.47 0 36.185 );
+freestreamValue uniform ( 257.47 0 36.185 );
+value           uniform ( 257.47 0 36.185 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.139173 0 0.990268 );
+dragDir         ( 0.990268 0 0.139173 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 8 deg | U = (257.469698, 0, 36.185006) ===
+AoA result: {'aoa_deg': '8.0', 'Cl': '0.805143', 'Cd': '0.116928', 'L_over_D': '6.8858', 'CmPitch': '0.011248', 'Ma_max': '4.1384', 'yplus_avg': '310.32', 'iters': 600, 'exec_time_s': '36.010'}
+=== AoA = 8 deg completed ===
+=== Final fixed aoa_polar.csv ===
+aoa_deg,Cl,Cd,L_over_D,CmPitch,Ma_max,yplus_avg,iters,exec_time_s
+0.0,0.003435,0.007719,0.4451,-0.001446,1.0823,106.33,600,40.800
+2.0,0.218749,0.012754,17.1511,0.006204,1.2463,129.32,600,41.160
+4.0,0.452122,0.029664,15.2413,0.010122,1.5575,177.96,600,35.990
+6.0,0.622388,0.063126,9.8595,0.013397,3.9191,332.28,600,37.100
+8.0,0.805143,0.116928,6.8858,0.011248,4.1384,310.32,600,36.010

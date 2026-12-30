@@ -1,0 +1,677 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  2512                                  |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : 87ed40d2-20251219 OPENFOAM=2512 version=v2512
+Arch   : "LSB;label=32;scalar=64"
+Exec   : decomposePar -force
+Date   : Dec 30 2026
+Time   : 09:10:57
+Host   : cbcn0155
+PID    : 2535492
+I/O    : uncollated
+Case   : /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/.work_baseline_190430
+nProcs : 1
+memory pool : not available
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 5, maxFileModificationPolls 20)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+
+
+Decomposing mesh
+
+Create mesh
+
+Calculating distribution of cells
+Decomposition method scotch [48] (region region0)
+
+Finished decomposition in 4.24 s
+
+Calculating original mesh data
+
+Distributing cells to processors
+
+Distributing faces to processors
+
+Distributing points to processors
+
+Constructing processor meshes
+
+Processor 0
+    Number of cells = 6717
+    Number of points = 8291
+    Number of faces shared with processor 1 = 272
+    Number of faces shared with processor 2 = 172
+    Number of faces shared with processor 4 = 67
+    Number of faces shared with processor 5 = 163
+    Number of faces shared with processor 8 = 98
+    Number of faces shared with processor 9 = 439
+    Number of faces shared with processor 43 = 6
+    Number of faces shared with processor 44 = 76
+    Number of processor patches = 8
+    Number of processor faces = 1293
+    Number of boundary faces = 1677
+
+Processor 1
+    Number of cells = 6600
+    Number of points = 7992
+    Number of faces shared with processor 0 = 272
+    Number of faces shared with processor 2 = 264
+    Number of faces shared with processor 43 = 272
+    Number of processor patches = 3
+    Number of processor faces = 808
+    Number of boundary faces = 1834
+
+Processor 2
+    Number of cells = 6632
+    Number of points = 8028
+    Number of faces shared with processor 0 = 172
+    Number of faces shared with processor 1 = 264
+    Number of faces shared with processor 3 = 160
+    Number of faces shared with processor 4 = 132
+    Number of processor patches = 4
+    Number of processor faces = 728
+    Number of boundary faces = 1922
+
+Processor 3
+    Number of cells = 6720
+    Number of points = 8127
+    Number of faces shared with processor 2 = 160
+    Number of faces shared with processor 4 = 336
+    Number of processor patches = 2
+    Number of processor faces = 496
+    Number of boundary faces = 2176
+
+Processor 4
+    Number of cells = 6600
+    Number of points = 8048
+    Number of faces shared with processor 0 = 67
+    Number of faces shared with processor 2 = 132
+    Number of faces shared with processor 3 = 336
+    Number of faces shared with processor 5 = 410
+    Number of processor patches = 4
+    Number of processor faces = 945
+    Number of boundary faces = 1797
+
+Processor 5
+    Number of cells = 6573
+    Number of points = 8083
+    Number of faces shared with processor 0 = 163
+    Number of faces shared with processor 4 = 410
+    Number of faces shared with processor 6 = 168
+    Number of faces shared with processor 8 = 330
+    Number of processor patches = 4
+    Number of processor faces = 1071
+    Number of boundary faces = 1777
+
+Processor 6
+    Number of cells = 6712
+    Number of points = 8154
+    Number of faces shared with processor 5 = 168
+    Number of faces shared with processor 7 = 168
+    Number of faces shared with processor 8 = 216
+    Number of faces shared with processor 16 = 192
+    Number of processor patches = 4
+    Number of processor faces = 744
+    Number of boundary faces = 1990
+
+Processor 7
+    Number of cells = 6600
+    Number of points = 8055
+    Number of faces shared with processor 6 = 168
+    Number of faces shared with processor 8 = 336
+    Number of faces shared with processor 10 = 192
+    Number of faces shared with processor 14 = 176
+    Number of faces shared with processor 16 = 24
+    Number of faces shared with processor 17 = 208
+    Number of processor patches = 6
+    Number of processor faces = 1104
+    Number of boundary faces = 1650
+
+Processor 8
+    Number of cells = 6602
+    Number of points = 8079
+    Number of faces shared with processor 0 = 98
+    Number of faces shared with processor 5 = 330
+    Number of faces shared with processor 6 = 216
+    Number of faces shared with processor 7 = 336
+    Number of faces shared with processor 9 = 50
+    Number of faces shared with processor 10 = 110
+    Number of processor patches = 6
+    Number of processor faces = 1140
+    Number of boundary faces = 1652
+
+Processor 9
+    Number of cells = 6732
+    Number of points = 8353
+    Number of faces shared with processor 0 = 439
+    Number of faces shared with processor 8 = 50
+    Number of faces shared with processor 10 = 298
+    Number of faces shared with processor 11 = 271
+    Number of faces shared with processor 42 = 40
+    Number of faces shared with processor 44 = 271
+    Number of processor patches = 6
+    Number of processor faces = 1369
+    Number of boundary faces = 1685
+
+Processor 10
+    Number of cells = 6616
+    Number of points = 8037
+    Number of faces shared with processor 7 = 192
+    Number of faces shared with processor 8 = 110
+    Number of faces shared with processor 9 = 298
+    Number of faces shared with processor 11 = 192
+    Number of faces shared with processor 14 = 248
+    Number of processor patches = 5
+    Number of processor faces = 1040
+    Number of boundary faces = 1654
+
+Processor 11
+    Number of cells = 6732
+    Number of points = 8133
+    Number of faces shared with processor 9 = 271
+    Number of faces shared with processor 10 = 192
+    Number of faces shared with processor 12 = 176
+    Number of faces shared with processor 14 = 88
+    Number of faces shared with processor 42 = 48
+    Number of processor patches = 5
+    Number of processor faces = 775
+    Number of boundary faces = 1887
+
+Processor 12
+    Number of cells = 6672
+    Number of points = 8064
+    Number of faces shared with processor 11 = 176
+    Number of faces shared with processor 13 = 128
+    Number of faces shared with processor 14 = 192
+    Number of faces shared with processor 21 = 216
+    Number of processor patches = 4
+    Number of processor faces = 712
+    Number of boundary faces = 1932
+
+Processor 13
+    Number of cells = 6600
+    Number of points = 8046
+    Number of faces shared with processor 12 = 128
+    Number of faces shared with processor 14 = 344
+    Number of faces shared with processor 17 = 184
+    Number of faces shared with processor 20 = 264
+    Number of faces shared with processor 21 = 168
+    Number of processor patches = 5
+    Number of processor faces = 1088
+    Number of boundary faces = 1650
+
+Processor 14
+    Number of cells = 6632
+    Number of points = 8127
+    Number of faces shared with processor 7 = 176
+    Number of faces shared with processor 10 = 248
+    Number of faces shared with processor 11 = 88
+    Number of faces shared with processor 12 = 192
+    Number of faces shared with processor 13 = 344
+    Number of faces shared with processor 17 = 120
+    Number of processor patches = 6
+    Number of processor faces = 1168
+    Number of boundary faces = 1658
+
+Processor 15
+    Number of cells = 6688
+    Number of points = 8136
+    Number of faces shared with processor 16 = 248
+    Number of faces shared with processor 17 = 88
+    Number of faces shared with processor 19 = 272
+    Number of faces shared with processor 28 = 248
+    Number of processor patches = 4
+    Number of processor faces = 856
+    Number of boundary faces = 1888
+
+Processor 16
+    Number of cells = 6640
+    Number of points = 8019
+    Number of faces shared with processor 6 = 192
+    Number of faces shared with processor 7 = 24
+    Number of faces shared with processor 15 = 248
+    Number of faces shared with processor 17 = 272
+    Number of processor patches = 4
+    Number of processor faces = 736
+    Number of boundary faces = 1884
+
+Processor 17
+    Number of cells = 6720
+    Number of points = 8145
+    Number of faces shared with processor 7 = 208
+    Number of faces shared with processor 13 = 184
+    Number of faces shared with processor 14 = 120
+    Number of faces shared with processor 15 = 88
+    Number of faces shared with processor 16 = 272
+    Number of faces shared with processor 19 = 120
+    Number of faces shared with processor 20 = 32
+    Number of processor patches = 7
+    Number of processor faces = 1024
+    Number of boundary faces = 1680
+
+Processor 18
+    Number of cells = 6720
+    Number of points = 8181
+    Number of faces shared with processor 19 = 152
+    Number of faces shared with processor 20 = 184
+    Number of faces shared with processor 22 = 112
+    Number of faces shared with processor 23 = 176
+    Number of faces shared with processor 27 = 240
+    Number of faces shared with processor 28 = 40
+    Number of faces shared with processor 31 = 184
+    Number of processor patches = 7
+    Number of processor faces = 1088
+    Number of boundary faces = 1680
+
+Processor 19
+    Number of cells = 6728
+    Number of points = 8199
+    Number of faces shared with processor 15 = 272
+    Number of faces shared with processor 17 = 120
+    Number of faces shared with processor 18 = 152
+    Number of faces shared with processor 20 = 280
+    Number of faces shared with processor 28 = 280
+    Number of processor patches = 5
+    Number of processor faces = 1104
+    Number of boundary faces = 1682
+
+Processor 20
+    Number of cells = 6680
+    Number of points = 8109
+    Number of faces shared with processor 13 = 264
+    Number of faces shared with processor 17 = 32
+    Number of faces shared with processor 18 = 184
+    Number of faces shared with processor 19 = 280
+    Number of faces shared with processor 21 = 160
+    Number of faces shared with processor 23 = 120
+    Number of processor patches = 6
+    Number of processor faces = 1040
+    Number of boundary faces = 1670
+
+Processor 21
+    Number of cells = 6600
+    Number of points = 8001
+    Number of faces shared with processor 12 = 216
+    Number of faces shared with processor 13 = 168
+    Number of faces shared with processor 20 = 160
+    Number of faces shared with processor 23 = 288
+    Number of processor patches = 4
+    Number of processor faces = 832
+    Number of boundary faces = 1826
+
+Processor 22
+    Number of cells = 6672
+    Number of points = 8073
+    Number of faces shared with processor 18 = 112
+    Number of faces shared with processor 23 = 288
+    Number of faces shared with processor 30 = 132
+    Number of faces shared with processor 31 = 228
+    Number of processor patches = 4
+    Number of processor faces = 760
+    Number of boundary faces = 1900
+
+Processor 23
+    Number of cells = 6648
+    Number of points = 8073
+    Number of faces shared with processor 18 = 176
+    Number of faces shared with processor 20 = 120
+    Number of faces shared with processor 21 = 288
+    Number of faces shared with processor 22 = 288
+    Number of processor patches = 4
+    Number of processor faces = 872
+    Number of boundary faces = 1830
+
+Processor 24
+    Number of cells = 6624
+    Number of points = 8055
+    Number of faces shared with processor 25 = 152
+    Number of faces shared with processor 26 = 224
+    Number of faces shared with processor 27 = 232
+    Number of faces shared with processor 29 = 152
+    Number of faces shared with processor 31 = 40
+    Number of faces shared with processor 32 = 208
+    Number of faces shared with processor 33 = 48
+    Number of processor patches = 7
+    Number of processor faces = 1056
+    Number of boundary faces = 1656
+
+Processor 25
+    Number of cells = 6640
+    Number of points = 8073
+    Number of faces shared with processor 24 = 152
+    Number of faces shared with processor 26 = 288
+    Number of faces shared with processor 29 = 176
+    Number of faces shared with processor 36 = 104
+    Number of processor patches = 4
+    Number of processor faces = 720
+    Number of boundary faces = 1996
+
+Processor 26
+    Number of cells = 6656
+    Number of points = 8091
+    Number of faces shared with processor 24 = 224
+    Number of faces shared with processor 25 = 288
+    Number of faces shared with processor 33 = 256
+    Number of faces shared with processor 36 = 192
+    Number of faces shared with processor 37 = 96
+    Number of processor patches = 5
+    Number of processor faces = 1056
+    Number of boundary faces = 1664
+
+Processor 27
+    Number of cells = 6600
+    Number of points = 8019
+    Number of faces shared with processor 18 = 240
+    Number of faces shared with processor 24 = 232
+    Number of faces shared with processor 28 = 213
+    Number of faces shared with processor 29 = 179
+    Number of faces shared with processor 31 = 176
+    Number of processor patches = 5
+    Number of processor faces = 1040
+    Number of boundary faces = 1650
+
+Processor 28
+    Number of cells = 6719
+    Number of points = 8253
+    Number of faces shared with processor 15 = 248
+    Number of faces shared with processor 18 = 40
+    Number of faces shared with processor 19 = 280
+    Number of faces shared with processor 27 = 213
+    Number of faces shared with processor 29 = 254
+    Number of processor patches = 5
+    Number of processor faces = 1035
+    Number of boundary faces = 1863
+
+Processor 29
+    Number of cells = 6601
+    Number of points = 7981
+    Number of faces shared with processor 24 = 152
+    Number of faces shared with processor 25 = 176
+    Number of faces shared with processor 27 = 179
+    Number of faces shared with processor 28 = 254
+    Number of processor patches = 4
+    Number of processor faces = 761
+    Number of boundary faces = 1859
+
+Processor 30
+    Number of cells = 6732
+    Number of points = 8177
+    Number of faces shared with processor 22 = 132
+    Number of faces shared with processor 31 = 189
+    Number of faces shared with processor 32 = 204
+    Number of faces shared with processor 34 = 52
+    Number of faces shared with processor 35 = 208
+    Number of processor patches = 5
+    Number of processor faces = 785
+    Number of boundary faces = 1955
+
+Processor 31
+    Number of cells = 6708
+    Number of points = 8218
+    Number of faces shared with processor 18 = 184
+    Number of faces shared with processor 22 = 228
+    Number of faces shared with processor 24 = 40
+    Number of faces shared with processor 27 = 176
+    Number of faces shared with processor 30 = 189
+    Number of faces shared with processor 32 = 360
+    Number of processor patches = 6
+    Number of processor faces = 1177
+    Number of boundary faces = 1677
+
+Processor 32
+    Number of cells = 6700
+    Number of points = 8186
+    Number of faces shared with processor 24 = 208
+    Number of faces shared with processor 30 = 204
+    Number of faces shared with processor 31 = 360
+    Number of faces shared with processor 33 = 284
+    Number of faces shared with processor 34 = 81
+    Number of processor patches = 5
+    Number of processor faces = 1137
+    Number of boundary faces = 1675
+
+Processor 33
+    Number of cells = 6600
+    Number of points = 8037
+    Number of faces shared with processor 24 = 48
+    Number of faces shared with processor 26 = 256
+    Number of faces shared with processor 32 = 284
+    Number of faces shared with processor 34 = 284
+    Number of faces shared with processor 37 = 200
+    Number of processor patches = 5
+    Number of processor faces = 1072
+    Number of boundary faces = 1650
+
+Processor 34
+    Number of cells = 6716
+    Number of points = 8159
+    Number of faces shared with processor 30 = 52
+    Number of faces shared with processor 32 = 81
+    Number of faces shared with processor 33 = 284
+    Number of faces shared with processor 35 = 280
+    Number of faces shared with processor 37 = 192
+    Number of faces shared with processor 42 = 168
+    Number of processor patches = 6
+    Number of processor faces = 1057
+    Number of boundary faces = 1679
+
+Processor 35
+    Number of cells = 6600
+    Number of points = 7974
+    Number of faces shared with processor 30 = 208
+    Number of faces shared with processor 34 = 280
+    Number of faces shared with processor 42 = 200
+    Number of processor patches = 3
+    Number of processor faces = 688
+    Number of boundary faces = 1922
+
+Processor 36
+    Number of cells = 6704
+    Number of points = 8127
+    Number of faces shared with processor 25 = 104
+    Number of faces shared with processor 26 = 192
+    Number of faces shared with processor 37 = 104
+    Number of faces shared with processor 38 = 208
+    Number of faces shared with processor 39 = 168
+    Number of processor patches = 5
+    Number of processor faces = 776
+    Number of boundary faces = 1924
+
+Processor 37
+    Number of cells = 6712
+    Number of points = 8244
+    Number of faces shared with processor 26 = 96
+    Number of faces shared with processor 33 = 200
+    Number of faces shared with processor 34 = 192
+    Number of faces shared with processor 36 = 104
+    Number of faces shared with processor 38 = 392
+    Number of faces shared with processor 42 = 136
+    Number of faces shared with processor 47 = 96
+    Number of processor patches = 7
+    Number of processor faces = 1216
+    Number of boundary faces = 1678
+
+Processor 38
+    Number of cells = 6608
+    Number of points = 8073
+    Number of faces shared with processor 36 = 208
+    Number of faces shared with processor 37 = 392
+    Number of faces shared with processor 39 = 208
+    Number of faces shared with processor 40 = 200
+    Number of faces shared with processor 47 = 112
+    Number of processor patches = 5
+    Number of processor faces = 1120
+    Number of boundary faces = 1652
+
+Processor 39
+    Number of cells = 6680
+    Number of points = 8109
+    Number of faces shared with processor 36 = 168
+    Number of faces shared with processor 38 = 208
+    Number of faces shared with processor 40 = 248
+    Number of faces shared with processor 41 = 184
+    Number of processor patches = 4
+    Number of processor faces = 808
+    Number of boundary faces = 1902
+
+Processor 40
+    Number of cells = 6728
+    Number of points = 8181
+    Number of faces shared with processor 38 = 200
+    Number of faces shared with processor 39 = 248
+    Number of faces shared with processor 41 = 312
+    Number of faces shared with processor 46 = 184
+    Number of faces shared with processor 47 = 128
+    Number of processor patches = 5
+    Number of processor faces = 1072
+    Number of boundary faces = 1682
+
+Processor 41
+    Number of cells = 6704
+    Number of points = 8226
+    Number of faces shared with processor 39 = 184
+    Number of faces shared with processor 40 = 312
+    Number of faces shared with processor 46 = 104
+    Number of processor patches = 3
+    Number of processor faces = 600
+    Number of boundary faces = 2276
+
+Processor 42
+    Number of cells = 6712
+    Number of points = 8226
+    Number of faces shared with processor 9 = 40
+    Number of faces shared with processor 11 = 48
+    Number of faces shared with processor 34 = 168
+    Number of faces shared with processor 35 = 200
+    Number of faces shared with processor 37 = 136
+    Number of faces shared with processor 44 = 320
+    Number of faces shared with processor 47 = 264
+    Number of processor patches = 7
+    Number of processor faces = 1176
+    Number of boundary faces = 1686
+
+Processor 43
+    Number of cells = 6624
+    Number of points = 8028
+    Number of faces shared with processor 0 = 6
+    Number of faces shared with processor 1 = 272
+    Number of faces shared with processor 44 = 290
+    Number of faces shared with processor 45 = 192
+    Number of processor patches = 4
+    Number of processor faces = 760
+    Number of boundary faces = 1904
+
+Processor 44
+    Number of cells = 6740
+    Number of points = 8288
+    Number of faces shared with processor 0 = 76
+    Number of faces shared with processor 9 = 271
+    Number of faces shared with processor 42 = 320
+    Number of faces shared with processor 43 = 290
+    Number of faces shared with processor 45 = 232
+    Number of faces shared with processor 47 = 48
+    Number of processor patches = 6
+    Number of processor faces = 1237
+    Number of boundary faces = 1687
+
+Processor 45
+    Number of cells = 6672
+    Number of points = 8082
+    Number of faces shared with processor 43 = 192
+    Number of faces shared with processor 44 = 232
+    Number of faces shared with processor 46 = 176
+    Number of faces shared with processor 47 = 176
+    Number of processor patches = 4
+    Number of processor faces = 776
+    Number of boundary faces = 1900
+
+Processor 46
+    Number of cells = 6712
+    Number of points = 8127
+    Number of faces shared with processor 40 = 184
+    Number of faces shared with processor 41 = 104
+    Number of faces shared with processor 45 = 176
+    Number of faces shared with processor 47 = 248
+    Number of processor patches = 4
+    Number of processor faces = 712
+    Number of boundary faces = 1974
+
+Processor 47
+    Number of cells = 6672
+    Number of points = 8118
+    Number of faces shared with processor 37 = 96
+    Number of faces shared with processor 38 = 112
+    Number of faces shared with processor 40 = 128
+    Number of faces shared with processor 42 = 264
+    Number of faces shared with processor 44 = 48
+    Number of faces shared with processor 45 = 176
+    Number of faces shared with processor 46 = 248
+    Number of processor patches = 7
+    Number of processor faces = 1072
+    Number of boundary faces = 1668
+
+Number of processor faces = 22851
+Max number of cells = 6740 (1.1% above average 6666.6667)
+Max number of processor patches = 8 (61.344538% above average 4.9583333)
+Max number of faces between processors = 1369 (43.783642% above average 952.125)
+
+Time = 0
+
+Processor 0: field transfer
+Processor 1: field transfer
+Processor 2: field transfer
+Processor 3: field transfer
+Processor 4: field transfer
+Processor 5: field transfer
+Processor 6: field transfer
+Processor 7: field transfer
+Processor 8: field transfer
+Processor 9: field transfer
+Processor 10: field transfer
+Processor 11: field transfer
+Processor 12: field transfer
+Processor 13: field transfer
+Processor 14: field transfer
+Processor 15: field transfer
+Processor 16: field transfer
+Processor 17: field transfer
+Processor 18: field transfer
+Processor 19: field transfer
+Processor 20: field transfer
+Processor 21: field transfer
+Processor 22: field transfer
+Processor 23: field transfer
+Processor 24: field transfer
+Processor 25: field transfer
+Processor 26: field transfer
+Processor 27: field transfer
+Processor 28: field transfer
+Processor 29: field transfer
+Processor 30: field transfer
+Processor 31: field transfer
+Processor 32: field transfer
+Processor 33: field transfer
+Processor 34: field transfer
+Processor 35: field transfer
+Processor 36: field transfer
+Processor 37: field transfer
+Processor 38: field transfer
+Processor 39: field transfer
+Processor 40: field transfer
+Processor 41: field transfer
+Processor 42: field transfer
+Processor 43: field transfer
+Processor 44: field transfer
+Processor 45: field transfer
+Processor 46: field transfer
+Processor 47: field transfer
+
+End
+

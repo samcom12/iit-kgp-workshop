@@ -1,0 +1,4 @@
+method,proc_boundary_faces,min_cells,max_cells,max_cell_imbalance_pct,exec_time_s,clock_time_s,wall_time_s
+scotch,1744,6600,6732,0.98,21.710,29.0,33.2246
+hierarchical_4x2x6,4496,6666,6670,0.05,47.270,53.0,54.7431
+hierarchical_8x1x6,1618,6666,6670,0.05,19.130,25.0,26.4599

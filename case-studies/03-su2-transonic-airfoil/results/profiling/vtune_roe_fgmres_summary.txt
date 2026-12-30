@@ -1,0 +1,38 @@
+Elapsed Time: 10.599s
+    CPU Time: 4.130s
+        Effective Time: 3.990s
+        Spin Time: 0.140s
+            MPI Busy Wait Time: 0.100s
+            Other: 0.040s
+        Overhead Time: 0s
+            Other: 0s
+    Total Thread Count: 2
+    Paused Time: 0s
+
+Top Hotspots
+Function                                                                                               Module        CPU Time  % of CPU Time(%)
+-----------------------------------------------------------------------------------------------------  ------------  --------  ----------------
+open                                                                                                   libc.so.6       0.710s             17.2%
+CSysMatrix<double>::ComputeILUPreconditioner                                                           SU2_CFD         0.470s             11.4%
+PMPI_Allreduce                                                                                         libmpi.so.12    0.410s              9.9%
+CSysMatrix<double>::BuildILUPreconditioner                                                             SU2_CFD         0.280s              6.8%
+CRoeBase<CRoeScheme<CNoViscousFlux<(unsigned long)2>>, CNoViscousFlux<(unsigned long)2>>::ComputeFlux  SU2_CFD         0.280s              6.8%
+[Others]                                                                                               N/A             1.980s             47.9%
+Effective CPU Utilization: 0.7%
+    Average Effective CPU Utilization: 0.314 out of 48
+Collection and Platform Info
+    Application Command Line: SU2_CFD "/home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil/results/profiling/_tmp_vtune_190005/roe_fgmres/roe_fgmres.cfg" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0012
+    Result Size: 7.4 MB 
+    Collection start time: 18:27:00 29/12/2026 UTC
+    Collection stop time: 18:27:11 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available

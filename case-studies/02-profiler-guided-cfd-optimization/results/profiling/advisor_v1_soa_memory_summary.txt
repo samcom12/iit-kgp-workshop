@@ -1,0 +1,35 @@
+advisor:   0 % done                                                            
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+Summary Data version="1.1.0"
+
+Below are the most time-consuming functions.
+
+             Function                   Source Location       CPU Time   
+______________________________________________________________________
+                               main   v1_soa_memory.cpp:510         0s
+(anonymous namespace)::compute_flux     v1_soa_memory.cpp:0     0.010s
+(anonymous namespace)::compute_flux     v1_soa_memory.cpp:0     0.470s
+(anonymous namespace)::compute_flux     v1_soa_memory.cpp:0     0.470s
+(anonymous namespace)::compute_flux   v1_soa_memory.cpp:332         0s
+
+
+Collection Details
+
+	Survey:	
+
+
+	Suitability:	
+		Not collected.
+
+
+	Dependencies:	
+		Not collected.
+
+
+
+Platform Information
+
+
+advisor: The report is saved in '/tmp/adv_v1_soa_memory_190017/advisor-summary.txt'.

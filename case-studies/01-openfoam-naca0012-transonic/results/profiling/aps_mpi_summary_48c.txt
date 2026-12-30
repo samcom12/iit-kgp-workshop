@@ -1,0 +1,41 @@
+Loading   0.0%Loading   2.08%Loading   4.17%Loading   6.25%Loading   8.33%Loading  10.42%Loading  12.50%Loading  14.58%Loading  16.67%Loading  18.75%Loading  20.83%Loading  22.92%Loading  25.00%Loading  27.08%Loading  29.17%Loading  31.25%Loading  33.33%Loading  35.42%Loading  37.50%Loading  39.58%Loading  41.67%Loading  43.75%Loading  45.83%Loading  47.92%Loading  50.00%Loading  52.08%Loading  54.17%Loading  56.25%Loading  58.33%Loading  60.42%Loading  62.50%Loading  64.58%Loading  66.67%Loading  68.75%Loading  70.83%Loading  72.92%Loading  75.00%Loading  77.08%Loading  79.17%Loading  81.25%Loading  83.33%Loading  85.42%Loading  87.50%Loading  89.58%Loading  91.67%Loading  93.75%Loading  95.83%Loading  97.92%Loading 100.00%Finalizing...| % - percentage of MPI functions total time
+| Function summary for all Ranks
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|           Function              Time(sec)          Time(%)        Imbalance(sec)          Imbalance(%)       Volume(MB)        Volume(%)             Calls
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------
+             MPI_Allreduce           358.62            53.01                222.55                32.89               N/A              N/A          30638112
+               MPI_Waitall           167.52            24.76                 72.95                10.78               N/A              N/A          18853465
+           MPI_Init_thread            69.07            10.21                  0.00                 0.00               N/A              N/A                48
+                 MPI_Isend            46.64             6.89                  0.00                 0.00               N/A              N/A          91904639
+                 MPI_Bcast            22.60             3.34                 21.95                 3.24               N/A              N/A             16560
+                 MPI_Irecv             8.03             1.19                  0.00                 0.00               N/A              N/A          91904639
+                  MPI_Test             1.39             0.21                  0.00                 0.00               N/A              N/A          91855764
+              MPI_Finalize             1.02             0.15                  0.00                 0.00               N/A              N/A                48
+              MPI_Comm_dup             1.02             0.15                  0.61                 0.09               N/A              N/A                48
+             MPI_Allgather             0.22             0.03                  0.01                 0.00               N/A              N/A                96
+       MPI_Type_contiguous             0.11             0.02                  0.00                 0.00               N/A              N/A               288
+              MPI_Alltoall             0.10             0.01                  0.02                 0.00               N/A              N/A               144
+             MPI_Comm_free             0.09             0.01                  0.00                 0.00               N/A              N/A                97
+         MPI_Type_set_name             0.03             0.00                  0.00                 0.00               N/A              N/A               288
+     MPI_Comm_create_group             0.03             0.00                  0.01                 0.00               N/A              N/A                96
+                  MPI_Send             0.02             0.00                  0.00                 0.00               N/A              N/A                47
+            MPI_Group_free             0.02             0.00                  0.00                 0.00               N/A              N/A               192
+         MPI_Buffer_attach             0.01             0.00                  0.00                 0.00               N/A              N/A                48
+             MPI_Type_free             0.01             0.00                  0.00                 0.00               N/A              N/A               288
+            MPI_Group_incl             0.01             0.00                  0.00                 0.00               N/A              N/A                96
+             MPI_Comm_size             0.01             0.00                  0.00                 0.00               N/A              N/A                96
+            MPI_Comm_group             0.00             0.00                  0.00                 0.00               N/A              N/A                96
+        MPI_Get_elements_x             0.00             0.00                  0.00                 0.00               N/A              N/A                94
+                  MPI_Recv             0.00             0.00                  0.00                 0.00               N/A              N/A                47
+                 MPI_Probe             0.00             0.00                  0.00                 0.00               N/A              N/A                47
+                  MPI_Wait             0.00             0.00                  0.00                 0.00               N/A              N/A               266
+         MPI_Buffer_detach             0.00             0.00                  0.00                 0.00               N/A              N/A                48
+         MPI_Comm_set_name             0.00             0.00                  0.00                 0.00               N/A              N/A                97
+           MPI_Type_commit             0.00             0.00                  0.00                 0.00               N/A              N/A               288
+             MPI_Comm_rank             0.00             0.00                  0.00                 0.00               N/A              N/A               241
+           MPI_Initialized             0.00             0.00                  0.00                 0.00               N/A              N/A                48
+             MPI_Finalized             0.00             0.00                  0.00                 0.00               N/A              N/A                48
+|===========================================================================================================================================================
+| TOTAL                              676.57           100.00                318.09                47.02               N/A              N/A         325176419
+
+WARNING: No information about Volume of transfers. Set the APS_STAT_LEVEL value to 2 or greater to generate results. 

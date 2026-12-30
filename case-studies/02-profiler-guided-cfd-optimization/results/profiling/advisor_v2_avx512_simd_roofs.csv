@@ -1,0 +1,39 @@
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Preparing data for display of survey call tree    advisor: Opening result  2 % Preparing data for display of survey call tree    advisor: Opening result 25 % Preparing data for display of survey call tree    advisor: Opening result 25 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             sep=,
+Name,Bandwidth,Type,TargetDevice
+DRAM Bandwidth (single node),121299196539,memory,CPU
+DRAM Bandwidth,242243158000,memory,CPU
+DRAM Bandwidth (single-threaded),15520947059,memory,CPU
+L1 Bandwidth,19244657086368,memory,CPU
+Scalar L1 Bandwidth,2190311381328,memory,CPU
+L1 Bandwidth (single-threaded),400930355966,memory,CPU
+Scalar L1 Bandwidth (single-threaded),45631487111,memory,CPU
+L2 Bandwidth,8071738886064,memory,CPU
+Scalar L2 Bandwidth,1148764139472,memory,CPU
+L2 Bandwidth (single-threaded),168161226793,memory,CPU
+Scalar L2 Bandwidth (single-threaded),23932586239,memory,CPU
+L3 Bandwidth,1246646983152,memory,CPU
+Scalar L3 Bandwidth,1043889680736,memory,CPU
+L3 Bandwidth (single-threaded),25971812149,memory,CPU
+Scalar L3 Bandwidth (single-threaded),21747701682,memory,CPU
+SP Vector FMA Peak,7625653233237,compute,CPU
+SP Vector FMA Peak (single-threaded),158550654880,compute,CPU
+DP Vector FMA Peak,3814206059630,compute,CPU
+DP Vector FMA Peak (single-threaded),79558559224,compute,CPU
+Scalar Add Peak,305205673279,compute,CPU
+Scalar Add Peak (single-threaded),6366617010,compute,CPU
+SP Vector Add Peak,3814742184024,compute,CPU
+SP Vector Add Peak (single-threaded),79552229292,compute,CPU
+DP Vector Add Peak,1906875057070,compute,CPU
+DP Vector Add Peak (single-threaded),39767944952,compute,CPU
+Int8 Vector Dot Product (VNNI) Peak,28970082419042,compute,CPU
+Int8 Vector Dot Product (VNNI) Peak (single-threaded),604251266229,compute,CPU
+Int16 Vector Dot Product (VNNI) Peak,14484559181451,compute,CPU
+Int16 Vector Dot Product (VNNI) Peak (single-threaded),302011566236,compute,CPU
+Integer Scalar Add Peak,364690426985,compute,CPU
+Integer Scalar Add Peak (single-threaded),7618040008,compute,CPU
+Int64 Vector Add Peak,2289166170041,compute,CPU
+Int64 Vector Add Peak (single-threaded),47747143008,compute,CPU
+Int32 Vector Add Peak,4577159591686,compute,CPU
+Int32 Vector Add Peak (single-threaded),95358927131,compute,CPU

@@ -1,0 +1,17 @@
+vtune: Using result path `/tmp/vt_v2_avx512_simd_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions 50 % Finalizing results                               vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Function,CPU Time,CPU Time:Effective Time,CPU Time:Spin Time,CPU Time:Spin Time:MPI Busy Wait Time,CPU Time:Spin Time:Other,CPU Time:Overhead Time,CPU Time:Overhead Time:Other,Module,Function (Full),Source File,Start Address
+(anonymous namespace)::fused_flux_update,2.350890,2.350890,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,"(anonymous namespace)::fused_flux_update(aero::CartDomain const&, (anonymous namespace)::SoASimdFields&, double, int)",v2_avx512_simd.cpp,0x409280
+_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0,1.589046,1.589046,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0,v2_avx512_simd.cpp,0x40c150
+(anonymous namespace)::reconstruct_muscl,0.581093,0.581093,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,"(anonymous namespace)::reconstruct_muscl(aero::CartDomain const&, (anonymous namespace)::SoASimdFields&)",v2_avx512_simd.cpp,0x407070
+(anonymous namespace)::compute_yflux_row,0.409996,0.409996,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,"(anonymous namespace)::compute_yflux_row(aero::CartDomain const&, (anonymous namespace)::SoASimdFields const&, int, double*, double*, double*, double*)",v2_avx512_simd.cpp,0x40b260
+PMPI_Sendrecv,0.279998,0.060003,0.219995,0.219995,0.0,0.0,0.0,libmpi.so.12,PMPI_Sendrecv,c_binding.c,0x238570
+PMPI_Allreduce,0.209967,0.209967,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Allreduce,c_binding.c,0x153520
+(anonymous namespace)::compute_primitives,0.190009,0.190009,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,"(anonymous namespace)::compute_primitives(aero::CartDomain const&, (anonymous namespace)::SoASimdFields&)",v2_avx512_simd.cpp,0x406e10
+PMPI_Init,0.180000,0.180000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Init,c_binding.c,0x1d6320
+(anonymous namespace)::compute_dt_and_barrier,0.179986,0.179986,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,"(anonymous namespace)::compute_dt_and_barrier(aero::CartDomain const&, (anonymous namespace)::SoASimdFields const&, double, double&)",v2_avx512_simd.cpp,0x4043f0
+_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0,0.158998,0.158998,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0,v2_avx512_simd.cpp,0x40c4f0
+__intel_avx_rep_memcpy,0.130011,0.130011,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,__intel_avx_rep_memcpy,[Unknown],0x412490
+(anonymous namespace)::exchange_halo_blocking,0.060010,0.060010,0.0,0.0,0.0,0.0,0.0,v2_avx512_simd,"(anonymous namespace)::exchange_halo_blocking(aero::CartDomain const&, (anonymous namespace)::SoASimdFields&)",v2_avx512_simd.cpp,0x4048d0
+PMPI_Barrier,0.009998,0.009998,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Barrier,c_binding.c,0x160d70
+syscall,0.009997,0.009997,0.0,0.0,0.0,0.0,0.0,libc.so.6,syscall,[Unknown],0x1087d0
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            

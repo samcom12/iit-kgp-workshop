@@ -1,0 +1,59 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190005
+SLURM_JOB_NAME = su2_profile
+SLURM_JOB_NODELIST = cbcn0012
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 2013018
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 48
+SLURM_TASK_PID = 2013018
+==========================================
+============================================================
+SU2 Profiling (APS MPI + VTune 2024.2 sw hotspots)
+Job ID         : 190005
+Node           : cbcn0012
+Ranks          : 48
+SU2_CFD        : /home/nsmapplication/samirs/spack/spack/opt/spack/linux-cascadelake/su2-8.2.0-hiqo7orvyeft3caiuzrwafmuprt6adqr/bin/SU2_CFD
+VTune          : Intel(R) VTune(TM) Profiler 2024.2.1 (build 628577) Command Line Tool
+Mesh           : /home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil/meshes/naca0012_coarse.su2 (coarse), iters=600
+Output Dir     : /home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil/results/profiling
+Start Time     : Tue Dec 29 23:53:50 IST 2026
+============================================================
+[jst_fgmres] Phase A: Intel APS MPI profiling (JST + FGMRES/ILU)...
+  -> clean_wall=10.0158s | iter/s=59.9053 | rms[Rho]=-2.9743 | CL=0.343809 | CD=0.021474 | MPI%=55.65
+[jst_fgmres] Phase B: VTune hotspots (sampling-mode=sw, rank 0 of 48)...
+[roe_fgmres] Phase A: Intel APS MPI profiling (ROE + FGMRES/ILU)...
+  -> clean_wall=9.9202s | iter/s=60.4827 | rms[Rho]=-3.2639 | CL=0.351842 | CD=0.023416 | MPI%=54.89
+[roe_fgmres] Phase B: VTune hotspots (sampling-mode=sw, rank 0 of 48)...
+[roe_bcgstab] Phase A: Intel APS MPI profiling (ROE + BCGSTAB/ILU)...
+  -> clean_wall=10.6406s | iter/s=56.3878 | rms[Rho]=-3.6760 | CL=0.359007 | CD=0.023512 | MPI%=50.90
+[roe_bcgstab] Phase B: VTune hotspots (sampling-mode=sw, rank 0 of 48)...
+============================================================
+Profiling Completed at Wed Dec 30 00:01:30 IST 2026
+case,conv_method,linear_solver,precond,iterations,wall_time_s,iter_per_sec,final_rms_rho,cl,cd,mpi_pct
+jst_fgmres,JST,FGMRES,ILU,600,10.0158,59.9053,-2.9743,0.343809,0.021474,55.65
+roe_fgmres,ROE,FGMRES,ILU,600,9.9202,60.4827,-3.2639,0.351842,0.023416,54.89
+roe_bcgstab,ROE,BCGSTAB,ILU,600,10.6406,56.3878,-3.6760,0.359007,0.023512,50.90
+total 285K
+drwxr-xr-x 5 samirs samirs 4.0K Dec 29 23:58 _tmp_vtune_190005
+-rw-r--r-- 1 samirs samirs  78K Dec 29 23:54 impi_stats_jst_fgmres.txt
+-rw-r--r-- 1 samirs samirs  80K Dec 29 23:59 impi_stats_roe_bcgstab.txt
+-rw-r--r-- 1 samirs samirs  79K Dec 29 23:56 impi_stats_roe_fgmres.txt
+-rw-r--r-- 1 samirs samirs  338 Dec 29 23:59 solver_comparison.csv
+-rw-r--r-- 1 samirs samirs 9.1K Dec 29 23:56 vtune_jst_fgmres_hotspots.csv
+-rw-r--r-- 1 samirs samirs 1.8K Dec 29 23:55 vtune_jst_fgmres_summary.txt
+-rw-r--r-- 1 samirs samirs  11K Dec 30 00:01 vtune_roe_bcgstab_hotspots.csv
+-rw-r--r-- 1 samirs samirs 2.3K Dec 30 00:00 vtune_roe_bcgstab_summary.txt
+-rw-r--r-- 1 samirs samirs  11K Dec 29 23:58 vtune_roe_fgmres_hotspots.csv
+-rw-r--r-- 1 samirs samirs 2.3K Dec 29 23:58 vtune_roe_fgmres_summary.txt
+============================================================

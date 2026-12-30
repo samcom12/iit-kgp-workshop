@@ -1,0 +1,478 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190017
+SLURM_JOB_NAME = aero_profile
+SLURM_JOB_NODELIST = cbcn0123
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 3256273
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP/case-studies/02-profiler-guided-cfd-optimization
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 48
+SLURM_TASK_PID = 3256273
+==========================================
+================================================================
+Profiling v0_baseline (grid=1200x400, steps=1400, flop_steps=300, 48 MPI ranks)
+================================================================
+vtune: Analyzing data in the node-wide mode. The hostname (cbcn0123) will be added to the result path/name.
+vtune: Warning: Only user space will be profiled due to credentials lack. Consider changing /proc/sys/kernel/perf_event_paranoid file for enabling kernel space profiling.
+vtune: Collection started.
+CSV_SUMMARY,v0_baseline,1200,400,403200,48,1,48,1400,0.214826,6.715022,84.062,47.075,2.258060,4.153264,0.562390,1.447423,1.759045,1.561450865419e+00,2.970818268518e+00,1.619808472500e-01,1.876009215607e+00
+vtune: Collection stopped.
+vtune: Using result path `/tmp/vt_v0_baseline_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions  0 % Finalizing the result                            vtune: Executing actions  0 % Clearing the database                            vtune: Executing actions  7 % Clearing the database                            vtune: Executing actions  7 % Loading raw data to the database                 vtune: Executing actions  7 % Loading 'systemcollector-3256654-cbcn0123.sc' filvtune: Executing actions 12 % Loading 'systemcollector-3256654-cbcn0123.sc' filvtune: Executing actions 12 % Loading '3256698.stat.perf' file                 vtune: Executing actions 12 % Loading '3256654-3256698.0.trace' file           vtune: Executing actions 12 % Loading 'userapicollector-3256698-db8c2339.trace'vtune: Executing actions 12 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Processing profile metrics and debug information vtune: Executing actions 19 % Processing profile metrics and debug information vtune: Executing actions 19 % Setting data model parameters                    vtune: Executing actions 19 % Resolving module symbols                         vtune: Executing actions 19 % Resolving information for `v0_baseline'          vtune: Executing actions 20 % Resolving information for `v0_baseline'          vtune: Executing actions 20 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/vtune/2024.2/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 21 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+vtune: Executing actions 22 % Resolving information for `libc.so.6'            vtune: Executing actions 22 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving thread name information                vtune: Executing actions 24 % Resolving thread name information                vtune: Executing actions 24 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving interrupt name information             vtune: Executing actions 26 % Resolving interrupt name information             vtune: Executing actions 26 % Processing profile metrics and debug information vtune: Executing actions 28 % Processing profile metrics and debug information vtune: Executing actions 29 % Processing profile metrics and debug information vtune: Executing actions 30 % Processing profile metrics and debug information vtune: Executing actions 30 % Preparing output tree                            vtune: Executing actions 30 % Parsing columns in input tree                    vtune: Executing actions 30 % Creating top-level columns                       vtune: Executing actions 31 % Creating top-level columns                       vtune: Executing actions 31 % Creating top-level rows                          vtune: Executing actions 31 % Setting data model parameters                    vtune: Executing actions 32 % Setting data model parameters                    vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 33 % Precomputing frequently used data                vtune: Executing actions 35 % Precomputing frequently used data                vtune: Executing actions 36 % Precomputing frequently used data                vtune: Executing actions 38 % Precomputing frequently used data                vtune: Executing actions 38 % Updating precomputed scalar metrics              vtune: Executing actions 39 % Updating precomputed scalar metrics              vtune: Executing actions 39 % Discarding redundant overtime data               vtune: Executing actions 41 % Discarding redundant overtime data               vtune: Executing actions 41 % Saving the result                                vtune: Executing actions 42 % Saving the result                                vtune: Executing actions 44 % Saving the result                                vtune: Executing actions 50 % Saving the result                                vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 8.071s
+    CPU Time: 6.800s
+        Effective Time: 6.790s
+        Spin Time: 0.010s
+            MPI Busy Wait Time: 0.010s
+            Other: 0s
+        Overhead Time: 0s
+            Other: 0s
+    Total Thread Count: 1
+    Paused Time: 0s
+
+Top Hotspots
+Function                                   Module       CPU Time  % of CPU Time(%)
+-----------------------------------------  -----------  --------  ----------------
+(anonymous namespace)::hllc_flux_branch    v0_baseline    2.250s             33.1%
+(anonymous namespace)::compute_flux        v0_baseline    1.960s             28.8%
+(anonymous namespace)::reconstruct_muscl   v0_baseline    1.050s             15.4%
+(anonymous namespace)::update_state        v0_baseline    0.470s              6.9%
+(anonymous namespace)::compute_primitives  v0_baseline    0.410s              6.0%
+[Others]                                   N/A            0.660s              9.7%
+Effective CPU Utilization: 1.8%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.847 out of 48
+Collection and Platform Info
+    Application Command Line: ./bin/v0_baseline "--nx" "1200" "--ny" "400" "--steps" "1400" "--quiet" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0123
+    Result Size: 5.1 MB 
+    Collection start time: 18:29:14 29/12/2026 UTC
+    Collection stop time: 18:29:22 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Collection started.
+CSV_SUMMARY,v0_baseline,1200,400,403200,48,1,48,1400,0.214826,6.622328,85.239,47.734,2.277240,4.053447,0.548630,1.478670,1.699248,1.561450865419e+00,2.970818268518e+00,1.619808472500e-01,1.876009215607e+00
+advisor: Collection stopped.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Clearing the database                             advisor: Opening result 10 % Clearing the database                             advisor: Opening result 10 % Loading raw data to the database                  advisor: Opening result 10 % Loading 'systemcollector-3258089-cbcn0123.sc' fileadvisor: Opening result 19 % Loading 'systemcollector-3258089-cbcn0123.sc' fileadvisor: Opening result 19 % Loading '3258089-3258126.0.trace' file            advisor: Opening result 19 % Loading 'userapicollector-3258126-eea45472.trace' advisor: Opening result 19 % Updating precomputed scalar metrics               advisor: Opening result 21 % Updating precomputed scalar metrics               advisor: Opening result 21 % Processing profile metrics and debug information  advisor: Opening result 21 % Setting data model parameters                     advisor: Opening result 21 % Resolving module symbols                          advisor: Opening result 21 % Resolving information for `v0_baseline'           advisor: Opening result 22 % Resolving information for `v0_baseline'           
+advisor: Warning: Cannot locate file `[stack]'.
+advisor: Opening result 22 % Resolving information for `[stack]'               advisor: Opening result 22 % Resolving information for `libmpi.so.12'          advisor: Opening result 23 % Resolving information for `libmpi.so.12'          advisor: Opening result 23 % Resolving information for `libittnotify_collector.
+advisor: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/advisor/2024.2/lib64/runtime/libittnotify_collector.so'.
+advisor: Opening result 24 % Resolving information for `libittnotify_collector.advisor: Opening result 24 % Resolving information for `libc.so.6'             
+advisor: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+advisor: Opening result 25 % Resolving information for `libc.so.6'             advisor: Opening result 25 % Resolving information for dangling locations      advisor: Opening result 26 % Resolving information for dangling locations      advisor: Opening result 26 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving thread name information                 advisor: Opening result 28 % Resolving thread name information                 advisor: Opening result 29 % Resolving thread name information                 advisor: Opening result 29 % Resolving call target names for dynamic code      advisor: Opening result 30 % Resolving call target names for dynamic code      advisor: Opening result 31 % Resolving call target names for dynamic code      advisor: Opening result 31 % Processing profile metrics and debug information  advisor: Opening result 34 % Processing profile metrics and debug information  advisor: Opening result 34 % Setting data model parameters                     advisor: Opening result 35 % Setting data model parameters                     advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 38 % Precomputing frequently used data                 advisor: Opening result 41 % Precomputing frequently used data                 advisor: Opening result 43 % Precomputing frequently used data                 advisor: Opening result 43 % Updating precomputed scalar metrics               advisor: Opening result 45 % Updating precomputed scalar metrics               advisor: Opening result 45 % Discarding redundant overtime data                advisor: Opening result 48 % Discarding redundant overtime data                advisor: Opening result 48 % Saving the result                                 advisor: Opening result 51 % Saving the result                                 advisor: Opening result 53 % Saving the result                                 advisor: Opening result 74 % Saving the result                                 advisor: Opening result 74 % Preparing data for display of survey call tree    advisor: Opening result 74 % Resolving module symbols                          advisor: Opening result 74 % Resolving bottom user stack information           advisor: Opening result 75 % Resolving bottom user stack information           advisor: Opening result 75 % Resolving thread name information                 advisor: Opening result 75 % Resolving call target names for dynamic code      advisor: Opening result 75 % Precomputing frequently used data                 advisor: Opening result 76 % Precomputing frequently used data                 advisor: Opening result 77 % Precomputing frequently used data                 advisor: Opening result 88 % Precomputing frequently used data                 advisor: Opening result 99 % Precomputing frequently used data                 advisor: Opening result 99 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: Higher instruction set architecture (ISA) available 
+
+Program Elapsed Time: 7.08s
+
+CPU Time: 7.08s
+Time in 11 Vectorized Loops: 6.37s
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Preparing data for display of survey call tree    advisor: Opening result  2 % Preparing data for display of survey call tree    advisor: Opening result 25 % Preparing data for display of survey call tree    advisor: Opening result 25 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: The Survey results have been collected with different application parameters: "--nx" "1200" "--ny" "400" "--steps" "1400" "--quiet" .
+advisor: Collection started.
+CSV_SUMMARY,v0_baseline,1200,400,403200,48,1,48,300,0.048788,2.383636,50.746,28.418,0.808022,1.182713,0.148441,0.908676,1.335647,1.441961456686e+00,2.994387104628e+00,3.780401666493e-02,1.366908992751e+00
+advisor: Opening result  0 % done                                              advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Loading raw data to the database                  advisor: Opening result  0 % Loading 'bandwidth_1798569085.hpc' file           advisor: Opening result 11 % Loading 'bandwidth_1798569085.hpc' file           advisor: Opening result 11 % Loading 'tripcounts_3258942_0.tcs' file           advisor: Opening result 23 % Loading 'tripcounts_3258942_0.tcs' file           advisor: Opening result 23 % Updating precomputed scalar metrics               advisor: Opening result 26 % Updating precomputed scalar metrics               advisor: Opening result 26 % Processing profile metrics and debug information  advisor: Opening result 26 % Setting data model parameters                     advisor: Opening result 26 % Resolving module symbols                          advisor: Opening result 41 % Resolving module symbols                          advisor: Opening result 41 % Processing profile metrics and debug information  advisor: Opening result 41 % Resolving FLOP information                        advisor: Opening result 45 % Resolving FLOP information                        advisor: Opening result 45 % Calculating function call count                   advisor: Opening result 49 % Calculating function call count                   advisor: Opening result 49 % Processing information for light dynamic instructiadvisor: Opening result 52 % Processing information for light dynamic instructiadvisor: Opening result 52 % Setting data model parameters                     advisor: Opening result 53 % Setting data model parameters                     advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 65 % Precomputing frequently used data                 advisor: Opening result 65 % Updating precomputed scalar metrics               advisor: Opening result 68 % Updating precomputed scalar metrics               advisor: Opening result 68 % Discarding redundant overtime data                advisor: Opening result 72 % Discarding redundant overtime data                advisor: Opening result 72 % Saving the result                                 advisor: Opening result 74 % Saving the result                                 advisor: Opening result 74 % Preparing data for display of survey call tree    advisor: Opening result 77 % Preparing data for display of survey call tree    advisor: Opening result 88 % Preparing data for display of survey call tree    advisor: Opening result 99 % Preparing data for display of survey call tree    advisor: Opening result 99 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: Higher instruction set architecture (ISA) available 
+
+Program Elapsed Time: 7.08s
+
+CPU Time: 7.08s
+Time in 11 Vectorized Loops: 6.37s
+GFLOPS: 0.23
+GINTOPS: 0.09
+
+CSV_SUMMARY,v0_baseline,1200,400,403200,48,1,48,1400,0.214826,6.718424,84.020,47.051,2.254446,4.105858,0.555991,1.506252,1.758700,1.561450865419e+00,2.970818268518e+00,1.619808472500e-01,1.876009215607e+00
+Intel(R) VTune(TM) Profiler 2024.2.1 collection completed successfully. Use the "aps --report /tmp/ipm_v0_baseline_190017/aps_mpi" command to generate textual and HTML reports for the profiling session.
+================================================================
+Profiling v1_soa_memory (grid=1200x400, steps=3200, flop_steps=300, 48 MPI ranks)
+================================================================
+vtune: Analyzing data in the node-wide mode. The hostname (cbcn0123) will be added to the result path/name.
+vtune: Warning: Only user space will be profiled due to credentials lack. Consider changing /proc/sys/kernel/perf_event_paranoid file for enabling kernel space profiling.
+vtune: Collection started.
+CSV_SUMMARY,v1_soa_memory,1200,400,403200,48,1,48,3200,0.484805,6.718283,192.049,107.547,1.248923,4.433933,0.545994,2.081465,2.184107,1.746863614532e+00,2.927738319790e+00,2.902710144849e-01,2.280500985788e+00
+vtune: Collection stopped.
+vtune: Using result path `/tmp/vt_v1_soa_memory_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions  0 % Finalizing the result                            vtune: Executing actions  0 % Clearing the database                            vtune: Executing actions  7 % Clearing the database                            vtune: Executing actions  7 % Loading raw data to the database                 vtune: Executing actions  7 % Loading 'systemcollector-3259419-cbcn0123.sc' filvtune: Executing actions 12 % Loading 'systemcollector-3259419-cbcn0123.sc' filvtune: Executing actions 12 % Loading '3259518.stat.perf' file                 vtune: Executing actions 12 % Loading '3259419-3259518.0.trace' file           vtune: Executing actions 12 % Loading 'userapicollector-3259518-1307e7da.trace'vtune: Executing actions 12 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Processing profile metrics and debug information vtune: Executing actions 19 % Processing profile metrics and debug information vtune: Executing actions 19 % Setting data model parameters                    vtune: Executing actions 19 % Resolving module symbols                         vtune: Executing actions 19 % Resolving information for `v1_soa_memory'        vtune: Executing actions 20 % Resolving information for `v1_soa_memory'        vtune: Executing actions 20 % Resolving information for `libtpsstool.so'       
+vtune: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/vtune/2024.2/lib64/libtpsstool.so'.
+vtune: Executing actions 20 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/vtune/2024.2/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 21 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+vtune: Executing actions 22 % Resolving information for `libc.so.6'            vtune: Executing actions 22 % Resolving information for dangling locations     vtune: Executing actions 22 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving thread name information                vtune: Executing actions 24 % Resolving thread name information                vtune: Executing actions 24 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving interrupt name information             vtune: Executing actions 26 % Resolving interrupt name information             vtune: Executing actions 26 % Processing profile metrics and debug information vtune: Executing actions 28 % Processing profile metrics and debug information vtune: Executing actions 29 % Processing profile metrics and debug information vtune: Executing actions 30 % Processing profile metrics and debug information vtune: Executing actions 30 % Preparing output tree                            vtune: Executing actions 30 % Parsing columns in input tree                    vtune: Executing actions 30 % Creating top-level columns                       vtune: Executing actions 31 % Creating top-level columns                       vtune: Executing actions 31 % Creating top-level rows                          vtune: Executing actions 31 % Setting data model parameters                    vtune: Executing actions 32 % Setting data model parameters                    vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 33 % Precomputing frequently used data                vtune: Executing actions 35 % Precomputing frequently used data                vtune: Executing actions 36 % Precomputing frequently used data                vtune: Executing actions 38 % Precomputing frequently used data                vtune: Executing actions 38 % Updating precomputed scalar metrics              vtune: Executing actions 39 % Updating precomputed scalar metrics              vtune: Executing actions 39 % Discarding redundant overtime data               vtune: Executing actions 41 % Discarding redundant overtime data               vtune: Executing actions 41 % Saving the result                                vtune: Executing actions 42 % Saving the result                                vtune: Executing actions 44 % Saving the result                                vtune: Executing actions 50 % Saving the result                                vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 7.843s
+    CPU Time: 6.750s
+        Effective Time: 6.520s
+        Spin Time: 0.230s
+            MPI Busy Wait Time: 0.230s
+            Other: 0s
+        Overhead Time: 0s
+            Other: 0s
+    Total Thread Count: 1
+    Paused Time: 0s
+
+Top Hotspots
+Function                                  Module         CPU Time  % of CPU Time(%)
+----------------------------------------  -------------  --------  ----------------
+(anonymous namespace)::hllc_flux_no_pow   v1_soa_memory    3.300s             48.9%
+(anonymous namespace)::reconstruct_muscl  v1_soa_memory    0.860s             12.7%
+(anonymous namespace)::compute_flux       v1_soa_memory    0.780s             11.6%
+(anonymous namespace)::update_state       v1_soa_memory    0.480s              7.1%
+PMPI_Allreduce                            libmpi.so.12     0.380s              5.6%
+[Others]                                  N/A              0.950s             14.1%
+Effective CPU Utilization: 1.8%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.869 out of 48
+Collection and Platform Info
+    Application Command Line: ./bin/v1_soa_memory "--nx" "1200" "--ny" "400" "--steps" "3200" "--quiet" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0123
+    Result Size: 5.0 MB 
+    Collection start time: 18:32:20 29/12/2026 UTC
+    Collection stop time: 18:32:28 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Collection started.
+CSV_SUMMARY,v1_soa_memory,1200,400,403200,48,1,48,3200,0.484805,6.763491,190.765,106.829,1.252766,4.431577,0.545213,2.067622,2.222150,1.746863614532e+00,2.927738319790e+00,2.902710144849e-01,2.280500985788e+00
+advisor: Collection stopped.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Clearing the database                             advisor: Opening result 10 % Clearing the database                             advisor: Opening result 10 % Loading raw data to the database                  advisor: Opening result 10 % Loading 'systemcollector-3259860-cbcn0123.sc' fileadvisor: Opening result 19 % Loading 'systemcollector-3259860-cbcn0123.sc' fileadvisor: Opening result 19 % Loading '3259860-3259897.0.trace' file            advisor: Opening result 19 % Loading 'userapicollector-3259897-68999ed1.trace' advisor: Opening result 19 % Updating precomputed scalar metrics               advisor: Opening result 21 % Updating precomputed scalar metrics               advisor: Opening result 21 % Processing profile metrics and debug information  advisor: Opening result 21 % Setting data model parameters                     advisor: Opening result 21 % Resolving module symbols                          advisor: Opening result 21 % Resolving information for `v1_soa_memory'         advisor: Opening result 22 % Resolving information for `v1_soa_memory'         
+advisor: Warning: Cannot locate file `[stack]'.
+advisor: Opening result 22 % Resolving information for `[stack]'               advisor: Opening result 23 % Resolving information for `[stack]'               advisor: Opening result 23 % Resolving information for `libmpi.so.12'          advisor: Opening result 24 % Resolving information for `libmpi.so.12'          advisor: Opening result 24 % Resolving information for `libittnotify_collector.
+advisor: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/advisor/2024.2/lib64/runtime/libittnotify_collector.so'.
+advisor: Opening result 25 % Resolving information for `libittnotify_collector.advisor: Opening result 25 % Resolving information for `libc.so.6'             
+advisor: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+advisor: Opening result 26 % Resolving information for `libc.so.6'             advisor: Opening result 26 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving thread name information                 advisor: Opening result 28 % Resolving thread name information                 advisor: Opening result 29 % Resolving thread name information                 advisor: Opening result 29 % Resolving call target names for dynamic code      advisor: Opening result 30 % Resolving call target names for dynamic code      advisor: Opening result 31 % Resolving call target names for dynamic code      advisor: Opening result 31 % Processing profile metrics and debug information  advisor: Opening result 34 % Processing profile metrics and debug information  advisor: Opening result 34 % Setting data model parameters                     advisor: Opening result 35 % Setting data model parameters                     advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 38 % Precomputing frequently used data                 advisor: Opening result 41 % Precomputing frequently used data                 advisor: Opening result 43 % Precomputing frequently used data                 advisor: Opening result 43 % Updating precomputed scalar metrics               advisor: Opening result 45 % Updating precomputed scalar metrics               advisor: Opening result 45 % Discarding redundant overtime data                advisor: Opening result 48 % Discarding redundant overtime data                advisor: Opening result 48 % Saving the result                                 advisor: Opening result 51 % Saving the result                                 advisor: Opening result 53 % Saving the result                                 advisor: Opening result 74 % Saving the result                                 advisor: Opening result 74 % Preparing data for display of survey call tree    advisor: Opening result 74 % Resolving module symbols                          advisor: Opening result 74 % Resolving information for dangling locations      advisor: Opening result 75 % Resolving information for dangling locations      advisor: Opening result 75 % Resolving bottom user stack information           advisor: Opening result 75 % Resolving thread name information                 advisor: Opening result 75 % Resolving call target names for dynamic code      advisor: Opening result 75 % Precomputing frequently used data                 advisor: Opening result 76 % Precomputing frequently used data                 advisor: Opening result 77 % Precomputing frequently used data                 advisor: Opening result 88 % Precomputing frequently used data                 advisor: Opening result 99 % Precomputing frequently used data                 advisor: Opening result 99 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: Higher instruction set architecture (ISA) available 
+
+Program Elapsed Time: 7.23s
+
+CPU Time: 7.23s
+Time in 9 Vectorized Loops: 5.79s
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Preparing data for display of survey call tree    advisor: Opening result  2 % Preparing data for display of survey call tree    advisor: Opening result 25 % Preparing data for display of survey call tree    advisor: Opening result 25 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: The Survey results have been collected with different application parameters: "--nx" "1200" "--ny" "400" "--steps" "3200" "--quiet" .
+advisor: Collection started.
+CSV_SUMMARY,v1_soa_memory,1200,400,403200,48,1,48,300,0.048788,1.489577,81.204,45.474,0.433569,0.723823,0.134840,0.499402,1.070398,1.441961456686e+00,2.994387104628e+00,3.780401666493e-02,1.366908992751e+00
+advisor: Opening result  0 % done                                              advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Loading raw data to the database                  advisor: Opening result  0 % Loading 'bandwidth_1798569276.hpc' file           advisor: Opening result 11 % Loading 'bandwidth_1798569276.hpc' file           advisor: Opening result 11 % Loading 'tripcounts_3261623_0.tcs' file           advisor: Opening result 23 % Loading 'tripcounts_3261623_0.tcs' file           advisor: Opening result 23 % Updating precomputed scalar metrics               advisor: Opening result 26 % Updating precomputed scalar metrics               advisor: Opening result 26 % Processing profile metrics and debug information  advisor: Opening result 26 % Setting data model parameters                     advisor: Opening result 26 % Resolving module symbols                          advisor: Opening result 26 % Resolving information for dangling locations      advisor: Opening result 27 % Resolving information for dangling locations      advisor: Opening result 41 % Resolving information for dangling locations      advisor: Opening result 41 % Processing profile metrics and debug information  advisor: Opening result 41 % Resolving FLOP information                        advisor: Opening result 45 % Resolving FLOP information                        advisor: Opening result 45 % Calculating function call count                   advisor: Opening result 49 % Calculating function call count                   advisor: Opening result 49 % Processing information for light dynamic instructiadvisor: Opening result 52 % Processing information for light dynamic instructiadvisor: Opening result 52 % Setting data model parameters                     advisor: Opening result 53 % Setting data model parameters                     advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 65 % Precomputing frequently used data                 advisor: Opening result 65 % Updating precomputed scalar metrics               advisor: Opening result 68 % Updating precomputed scalar metrics               advisor: Opening result 68 % Discarding redundant overtime data                advisor: Opening result 72 % Discarding redundant overtime data                advisor: Opening result 72 % Saving the result                                 advisor: Opening result 75 % Saving the result                                 advisor: Opening result 75 % Preparing data for display of survey call tree    advisor: Opening result 77 % Preparing data for display of survey call tree    advisor: Opening result 88 % Preparing data for display of survey call tree    advisor: Opening result 100 % Preparing data for display of survey call tree   advisor: Opening result 100 % done                                             
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: Higher instruction set architecture (ISA) available 
+
+Program Elapsed Time: 7.23s
+
+CPU Time: 7.23s
+Time in 9 Vectorized Loops: 5.79s
+GFLOPS: 0.22
+GINTOPS: 0.07
+
+CSV_SUMMARY,v1_soa_memory,1200,400,403200,48,1,48,3200,0.484805,6.766694,190.675,106.778,1.249027,4.421414,0.549099,2.087446,2.201570,1.746863614532e+00,2.927738319790e+00,2.902710144849e-01,2.280500985788e+00
+Intel(R) VTune(TM) Profiler 2024.2.1 collection completed successfully. Use the "aps --report /tmp/ipm_v1_soa_memory_190017/aps_mpi" command to generate textual and HTML reports for the profiling session.
+================================================================
+Profiling v2_avx512_simd (grid=1200x400, steps=6000, flop_steps=300, 48 MPI ranks)
+================================================================
+vtune: Analyzing data in the node-wide mode. The hostname (cbcn0123) will be added to the result path/name.
+vtune: Warning: Only user space will be profiled due to credentials lack. Consider changing /proc/sys/kernel/perf_event_paranoid file for enabling kernel space profiling.
+vtune: Collection started.
+CSV_SUMMARY,v2_avx512_simd,1200,400,403200,48,1,48,6000,0.903667,6.242570,387.533,217.018,1.173876,4.593353,0.000000,0.376263,0.482294,1.995849882251e+00,2.819596147422e+00,3.791123913541e-01,2.812165669905e+00
+vtune: Collection stopped.
+vtune: Using result path `/tmp/vt_v2_avx512_simd_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions  0 % Finalizing the result                            vtune: Executing actions  0 % Clearing the database                            vtune: Executing actions  7 % Clearing the database                            vtune: Executing actions  7 % Loading raw data to the database                 vtune: Executing actions  7 % Loading 'systemcollector-3262101-cbcn0123.sc' filvtune: Executing actions 12 % Loading 'systemcollector-3262101-cbcn0123.sc' filvtune: Executing actions 12 % Loading '3262145.stat.perf' file                 vtune: Executing actions 12 % Loading '3262101-3262145.0.trace' file           vtune: Executing actions 12 % Loading 'userapicollector-3262145-7d5bcaaf.trace'vtune: Executing actions 12 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Processing profile metrics and debug information vtune: Executing actions 19 % Processing profile metrics and debug information vtune: Executing actions 19 % Setting data model parameters                    vtune: Executing actions 19 % Resolving module symbols                         vtune: Executing actions 19 % Resolving information for `v2_avx512_simd'       vtune: Executing actions 20 % Resolving information for `v2_avx512_simd'       vtune: Executing actions 20 % Resolving information for `ld-linux-x86-64.so.2' vtune: Executing actions 20 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/vtune/2024.2/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 22 % Resolving information for `libittnotify_collectorvtune: Executing actions 22 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+vtune: Executing actions 22 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving thread name information                vtune: Executing actions 24 % Resolving thread name information                vtune: Executing actions 24 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving interrupt name information             vtune: Executing actions 26 % Resolving interrupt name information             vtune: Executing actions 26 % Processing profile metrics and debug information vtune: Executing actions 28 % Processing profile metrics and debug information vtune: Executing actions 29 % Processing profile metrics and debug information vtune: Executing actions 30 % Processing profile metrics and debug information vtune: Executing actions 30 % Preparing output tree                            vtune: Executing actions 30 % Parsing columns in input tree                    vtune: Executing actions 30 % Creating top-level columns                       vtune: Executing actions 31 % Creating top-level columns                       vtune: Executing actions 31 % Creating top-level rows                          vtune: Executing actions 31 % Setting data model parameters                    vtune: Executing actions 32 % Setting data model parameters                    vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 32 % Precomputing frequently used data                vtune: Executing actions 33 % Precomputing frequently used data                vtune: Executing actions 35 % Precomputing frequently used data                vtune: Executing actions 36 % Precomputing frequently used data                vtune: Executing actions 38 % Precomputing frequently used data                vtune: Executing actions 38 % Updating precomputed scalar metrics              vtune: Executing actions 39 % Updating precomputed scalar metrics              vtune: Executing actions 39 % Discarding redundant overtime data               vtune: Executing actions 41 % Discarding redundant overtime data               vtune: Executing actions 41 % Saving the result                                vtune: Executing actions 42 % Saving the result                                vtune: Executing actions 44 % Saving the result                                vtune: Executing actions 50 % Saving the result                                vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 7.396s
+    CPU Time: 6.340s
+        Effective Time: 6.120s
+        Spin Time: 0.220s
+            MPI Busy Wait Time: 0.220s
+            Other: 0s
+        Overhead Time: 0s
+            Other: 0s
+    Total Thread Count: 1
+    Paused Time: 0s
+
+Top Hotspots
+Function                                                    Module          CPU Time  % of CPU Time(%)
+----------------------------------------------------------  --------------  --------  ----------------
+(anonymous namespace)::fused_flux_update                    v2_avx512_simd    2.351s             37.1%
+_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0  v2_avx512_simd    1.589s             25.1%
+(anonymous namespace)::reconstruct_muscl                    v2_avx512_simd    0.581s              9.2%
+(anonymous namespace)::compute_yflux_row                    v2_avx512_simd    0.410s              6.5%
+PMPI_Sendrecv                                               libmpi.so.12      0.280s              4.4%
+[Others]                                                    N/A               1.129s             17.8%
+Effective CPU Utilization: 1.8%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.867 out of 48
+Collection and Platform Info
+    Application Command Line: ./bin/v2_avx512_simd "--nx" "1200" "--ny" "400" "--steps" "6000" "--quiet" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0123
+    Result Size: 5.2 MB 
+    Collection start time: 18:35:31 29/12/2026 UTC
+    Collection stop time: 18:35:38 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Collection started.
+CSV_SUMMARY,v2_avx512_simd,1200,400,403200,48,1,48,6000,0.903667,6.206252,389.801,218.288,1.147209,4.567098,0.000000,0.374568,0.454601,1.995849882251e+00,2.819596147422e+00,3.791123913541e-01,2.812165669905e+00
+advisor: Collection stopped.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Clearing the database                             advisor: Opening result 10 % Clearing the database                             advisor: Opening result 10 % Loading raw data to the database                  advisor: Opening result 10 % Loading 'systemcollector-3262751-cbcn0123.sc' fileadvisor: Opening result 19 % Loading 'systemcollector-3262751-cbcn0123.sc' fileadvisor: Opening result 19 % Loading '3262751-3262788.0.trace' file            advisor: Opening result 19 % Loading 'userapicollector-3262788-b467dbe4.trace' advisor: Opening result 19 % Updating precomputed scalar metrics               advisor: Opening result 21 % Updating precomputed scalar metrics               advisor: Opening result 21 % Processing profile metrics and debug information  advisor: Opening result 21 % Setting data model parameters                     advisor: Opening result 21 % Resolving module symbols                          advisor: Opening result 21 % Resolving information for `v2_avx512_simd'        advisor: Opening result 22 % Resolving information for `v2_avx512_simd'        
+advisor: Warning: Cannot locate file `[stack]'.
+advisor: Opening result 22 % Resolving information for `[stack]'               advisor: Opening result 22 % Resolving information for `libmpi.so.12'          advisor: Opening result 23 % Resolving information for `libmpi.so.12'          advisor: Opening result 23 % Resolving information for `libittnotify_collector.
+advisor: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/advisor/2024.2/lib64/runtime/libittnotify_collector.so'.
+advisor: Opening result 24 % Resolving information for `libittnotify_collector.advisor: Opening result 24 % Resolving information for `libc.so.6'             
+advisor: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+advisor: Opening result 25 % Resolving information for `libc.so.6'             advisor: Opening result 25 % Resolving information for dangling locations      advisor: Opening result 26 % Resolving information for dangling locations      advisor: Opening result 26 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving thread name information                 advisor: Opening result 28 % Resolving thread name information                 advisor: Opening result 29 % Resolving thread name information                 advisor: Opening result 29 % Resolving call target names for dynamic code      advisor: Opening result 30 % Resolving call target names for dynamic code      advisor: Opening result 31 % Resolving call target names for dynamic code      advisor: Opening result 31 % Processing profile metrics and debug information  advisor: Opening result 34 % Processing profile metrics and debug information  advisor: Opening result 34 % Setting data model parameters                     advisor: Opening result 35 % Setting data model parameters                     advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 38 % Precomputing frequently used data                 advisor: Opening result 41 % Precomputing frequently used data                 advisor: Opening result 43 % Precomputing frequently used data                 advisor: Opening result 43 % Updating precomputed scalar metrics               advisor: Opening result 45 % Updating precomputed scalar metrics               advisor: Opening result 45 % Discarding redundant overtime data                advisor: Opening result 48 % Discarding redundant overtime data                advisor: Opening result 48 % Saving the result                                 advisor: Opening result 51 % Saving the result                                 advisor: Opening result 53 % Saving the result                                 advisor: Opening result 74 % Saving the result                                 advisor: Opening result 74 % Preparing data for display of survey call tree    advisor: Opening result 74 % Resolving module symbols                          advisor: Opening result 74 % Resolving bottom user stack information           advisor: Opening result 75 % Resolving bottom user stack information           advisor: Opening result 75 % Resolving thread name information                 advisor: Opening result 75 % Resolving call target names for dynamic code      advisor: Opening result 75 % Precomputing frequently used data                 advisor: Opening result 76 % Precomputing frequently used data                 advisor: Opening result 77 % Precomputing frequently used data                 advisor: Opening result 88 % Precomputing frequently used data                 advisor: Opening result 100 % Precomputing frequently used data                advisor: Opening result 100 % done                                             
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+
+Program Elapsed Time: 6.67s
+
+CPU Time: 6.67s
+Time in 11 Vectorized Loops: 5.39s
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Preparing data for display of survey call tree    advisor: Opening result  2 % Preparing data for display of survey call tree    advisor: Opening result 25 % Preparing data for display of survey call tree    advisor: Opening result 25 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: The Survey results have been collected with different application parameters: "--nx" "1200" "--ny" "400" "--steps" "6000" "--quiet" .
+advisor: Collection started.
+CSV_SUMMARY,v2_avx512_simd,1200,400,403200,48,1,48,300,0.048788,0.801571,150.904,84.506,0.220907,0.389645,0.000000,0.314701,0.498841,1.441961456686e+00,2.994387104628e+00,3.780401666493e-02,1.366908992751e+00
+advisor: Opening result  0 % done                                              advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Loading raw data to the database                  advisor: Opening result  0 % Loading 'bandwidth_1798569467.hpc' file           advisor: Opening result 11 % Loading 'bandwidth_1798569467.hpc' file           advisor: Opening result 11 % Loading 'tripcounts_3263508_0.tcs' file           advisor: Opening result 23 % Loading 'tripcounts_3263508_0.tcs' file           advisor: Opening result 23 % Updating precomputed scalar metrics               advisor: Opening result 26 % Updating precomputed scalar metrics               advisor: Opening result 26 % Processing profile metrics and debug information  advisor: Opening result 26 % Setting data model parameters                     advisor: Opening result 26 % Resolving module symbols                          advisor: Opening result 41 % Resolving module symbols                          advisor: Opening result 41 % Processing profile metrics and debug information  advisor: Opening result 41 % Resolving FLOP information                        advisor: Opening result 45 % Resolving FLOP information                        advisor: Opening result 45 % Calculating function call count                   advisor: Opening result 49 % Calculating function call count                   advisor: Opening result 49 % Processing information for light dynamic instructiadvisor: Opening result 52 % Processing information for light dynamic instructiadvisor: Opening result 52 % Setting data model parameters                     advisor: Opening result 53 % Setting data model parameters                     advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 65 % Precomputing frequently used data                 advisor: Opening result 65 % Updating precomputed scalar metrics               advisor: Opening result 68 % Updating precomputed scalar metrics               advisor: Opening result 68 % Discarding redundant overtime data                advisor: Opening result 72 % Discarding redundant overtime data                advisor: Opening result 72 % Saving the result                                 advisor: Opening result 74 % Saving the result                                 advisor: Opening result 74 % Preparing data for display of survey call tree    advisor: Opening result 77 % Preparing data for display of survey call tree    advisor: Opening result 88 % Preparing data for display of survey call tree    advisor: Opening result 99 % Preparing data for display of survey call tree    advisor: Opening result 99 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  0 % done                              
+advisor: Preparing frequently used data 100 % done                             
+
+Program Elapsed Time: 6.67s
+
+CPU Time: 6.67s
+Time in 11 Vectorized Loops: 5.39s
+GFLOPS: 0.14
+GINTOPS: 0.00
+
+CSV_SUMMARY,v2_avx512_simd,1200,400,403200,48,1,48,6000,0.903667,6.285947,384.858,215.521,1.156725,4.588079,0.000000,0.383420,0.518770,1.995849882251e+00,2.819596147422e+00,3.791123913541e-01,2.812165669905e+00
+Intel(R) VTune(TM) Profiler 2024.2.1 collection completed successfully. Use the "aps --report /tmp/ipm_v2_avx512_simd_190017/aps_mpi" command to generate textual and HTML reports for the profiling session.
+================================================================
+Profiling v3_mpi_overlap_hybrid (grid=1200x400, steps=5500, flop_steps=300, 48 MPI ranks)
+================================================================
+vtune: Analyzing data in the node-wide mode. The hostname (cbcn0123) will be added to the result path/name.
+vtune: Warning: Only user space will be profiled due to credentials lack. Consider changing /proc/sys/kernel/perf_event_paranoid file for enabling kernel space profiling.
+vtune: Collection started.
+CSV_SUMMARY,v3_mpi_overlap_hybrid,1200,400,403200,48,1,48,5500,0.828878,6.263863,354.031,198.257,0.000000,5.869607,0.000000,0.248708,0.533050,1.964351707840e+00,2.844005305765e+00,3.566074579681e-01,2.733979808828e+00
+vtune: Collection stopped.
+vtune: Using result path `/tmp/vt_v3_mpi_overlap_hybrid_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions  0 % Finalizing the result                            vtune: Executing actions  0 % Clearing the database                            vtune: Executing actions  7 % Clearing the database                            vtune: Executing actions  7 % Loading raw data to the database                 vtune: Executing actions  7 % Loading 'systemcollector-3264097-cbcn0123.sc' filvtune: Executing actions 12 % Loading 'systemcollector-3264097-cbcn0123.sc' filvtune: Executing actions 12 % Loading '3264141.stat.perf' file                 vtune: Executing actions 12 % Loading '3264097-3264141.0.trace' file           vtune: Executing actions 12 % Loading 'userapicollector-3264141-59957826.trace'vtune: Executing actions 12 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Updating precomputed scalar metrics              vtune: Executing actions 14 % Processing profile metrics and debug information vtune: Executing actions 19 % Processing profile metrics and debug information vtune: Executing actions 19 % Setting data model parameters                    vtune: Executing actions 19 % Resolving module symbols                         vtune: Executing actions 19 % Resolving information for `libtpsstool.so'       
+vtune: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/vtune/2024.2/lib64/libtpsstool.so'.
+vtune: Executing actions 19 % Resolving information for `v3_mpi_overlap_hybrid'vtune: Executing actions 19 % Resolving information for `libpindwarf.so'       vtune: Executing actions 20 % Resolving information for `libpindwarf.so'       vtune: Executing actions 20 % Resolving information for `ld-linux-x86-64.so.2' vtune: Executing actions 20 % Resolving information for `libdwarf.so'          vtune: Executing actions 20 % Resolving information for `pinbin'               vtune: Executing actions 20 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libmpi.so.12'         vtune: Executing actions 21 % Resolving information for `libittnotify_collector
+vtune: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/vtune/2024.2/lib64/runtime/libittnotify_collector.so'.
+vtune: Executing actions 21 % Resolving information for `libtbbmalloc.so.2'    vtune: Executing actions 21 % Resolving information for `libc++.so'            vtune: Executing actions 21 % Resolving information for `libc++abi.so'         vtune: Executing actions 22 % Resolving information for `libc++abi.so'         vtune: Executing actions 22 % Resolving information for `libiomp5.so'          vtune: Executing actions 22 % Resolving information for `libc.so.6'            
+vtune: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+vtune: Executing actions 22 % Resolving information for `libc-dynamic.so'      vtune: Executing actions 22 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving bottom user stack information          vtune: Executing actions 23 % Resolving thread name information                vtune: Executing actions 24 % Resolving thread name information                vtune: Executing actions 24 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving call target names for dynamic code     vtune: Executing actions 25 % Resolving interrupt name information             vtune: Executing actions 26 % Resolving interrupt name information             vtune: Executing actions 26 % Processing profile metrics and debug information vtune: Executing actions 28 % Processing profile metrics and debug information vtune: Executing actions 29 % Processing profile metrics and debug information vtune: Executing actions 30 % Processing profile metrics and debug information vtune: Executing actions 30 % Setting data model parameters                    vtune: Executing actions 30 % Precomputing frequently used data                vtune: Executing actions 30 % Precomputing frequently used data                vtune: Executing actions 31 % Precomputing frequently used data                vtune: Executing actions 33 % Precomputing frequently used data                vtune: Executing actions 34 % Precomputing frequently used data                vtune: Executing actions 36 % Precomputing frequently used data                vtune: Executing actions 36 % Updating precomputed scalar metrics              vtune: Executing actions 37 % Updating precomputed scalar metrics              vtune: Executing actions 37 % Discarding redundant overtime data               vtune: Executing actions 39 % Discarding redundant overtime data               vtune: Executing actions 39 % Saving the result                                vtune: Executing actions 41 % Saving the result                                vtune: Executing actions 42 % Saving the result                                vtune: Executing actions 50 % Saving the result                                vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 9.545s
+    CPU Time: 6.660s
+        Effective Time: 6.550s
+        Spin Time: 0s
+            Imbalance or Serial Spinning: 0s
+            Lock Contention: 0s
+            Other: 0s
+        Overhead Time: 0.110s
+            Creation: 0s
+            Scheduling: 0s
+            Reduction: 0s
+            Atomics: 0s
+            Other: 0.110s
+    Total Thread Count: 1
+    Paused Time: 0s
+
+Top Hotspots
+Function                                                    Module                 CPU Time  % of CPU Time(%)
+----------------------------------------------------------  ---------------------  --------  ----------------
+(anonymous namespace)::fused_box_thread                     v3_mpi_overlap_hybrid    2.420s             36.3%
+_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0  v3_mpi_overlap_hybrid    1.550s             23.3%
+(anonymous namespace)::compute_primitives_box               v3_mpi_overlap_hybrid    0.370s              5.6%
+(anonymous namespace)::compute_interior_overlap             v3_mpi_overlap_hybrid    0.290s              4.4%
+_ZN12_GLOBAL__N_120hllc_flux_branchlessEddddddddRdS0_S0_S0  v3_mpi_overlap_hybrid    0.270s              4.1%
+[Others]                                                    N/A                      1.760s             26.4%
+Effective CPU Utilization: 1.5%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.702 out of 48
+Collection and Platform Info
+    Application Command Line: ./bin/v3_mpi_overlap_hybrid "--nx" "1200" "--ny" "400" "--steps" "5500" "--quiet" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0123
+    Result Size: 5.8 MB 
+    Collection start time: 18:38:59 29/12/2026 UTC
+    Collection stop time: 18:39:08 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Collection started.
+CSV_SUMMARY,v3_mpi_overlap_hybrid,1200,400,403200,48,1,48,5500,0.828878,6.252931,354.650,198.604,0.000000,5.798110,0.000000,0.251655,0.517144,1.964351707840e+00,2.844005305765e+00,3.566074579681e-01,2.733979808828e+00
+advisor: Collection stopped.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Clearing the database                             advisor: Opening result 10 % Clearing the database                             advisor: Opening result 10 % Loading raw data to the database                  advisor: Opening result 10 % Loading 'systemcollector-3265492-cbcn0123.sc' fileadvisor: Opening result 19 % Loading 'systemcollector-3265492-cbcn0123.sc' fileadvisor: Opening result 19 % Loading '3265492-3265529.0.trace' file            advisor: Opening result 19 % Loading 'userapicollector-3265529-3a775891.trace' advisor: Opening result 19 % Updating precomputed scalar metrics               advisor: Opening result 21 % Updating precomputed scalar metrics               advisor: Opening result 21 % Processing profile metrics and debug information  advisor: Opening result 21 % Setting data model parameters                     advisor: Opening result 21 % Resolving module symbols                          
+advisor: Warning: Cannot locate file `[stack]'.
+advisor: Opening result 21 % Resolving information for `[stack]'               advisor: Opening result 21 % Resolving information for `libc-dynamic.so'       advisor: Opening result 21 % Resolving information for `v3_mpi_overlap_hybrid' advisor: Opening result 22 % Resolving information for `v3_mpi_overlap_hybrid' advisor: Opening result 22 % Resolving information for `libtpsstool.so'        
+advisor: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/advisor/2024.2/lib64/libtpsstool.so'.
+advisor: Opening result 22 % Resolving information for `ld-linux-x86-64.so.2'  advisor: Opening result 22 % Resolving information for `libpindwarf.so'        advisor: Opening result 23 % Resolving information for `libpindwarf.so'        advisor: Opening result 23 % Resolving information for `pinbin'                advisor: Opening result 23 % Resolving information for `libdwarf.so'           advisor: Opening result 23 % Resolving information for `libmpi.so.12'          advisor: Opening result 24 % Resolving information for `libmpi.so.12'          advisor: Opening result 24 % Resolving information for `libittnotify_collector.
+advisor: Warning: Cannot locate debugging information for file `/home/apps/intel/2024/advisor/2024.2/lib64/runtime/libittnotify_collector.so'.
+advisor: Opening result 24 % Resolving information for `libtbbmalloc.so.2'     advisor: Opening result 24 % Resolving information for `libc++.so'             advisor: Opening result 25 % Resolving information for `libc++.so'             advisor: Opening result 25 % Resolving information for `libiomp5.so'           advisor: Opening result 25 % Resolving information for `libc++abi.so'          advisor: Opening result 25 % Resolving information for dangling locations      advisor: Opening result 26 % Resolving information for dangling locations      advisor: Opening result 26 % Resolving information for `libc.so.6'             
+advisor: Warning: Cannot locate debugging information for file `/lib64/libc.so.6'.
+advisor: Opening result 26 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving bottom user stack information           advisor: Opening result 27 % Resolving thread name information                 advisor: Opening result 28 % Resolving thread name information                 advisor: Opening result 29 % Resolving thread name information                 advisor: Opening result 29 % Resolving call target names for dynamic code      advisor: Opening result 30 % Resolving call target names for dynamic code      advisor: Opening result 31 % Resolving call target names for dynamic code      advisor: Opening result 31 % Processing profile metrics and debug information  advisor: Opening result 34 % Processing profile metrics and debug information  advisor: Opening result 34 % Setting data model parameters                     advisor: Opening result 35 % Setting data model parameters                     advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 35 % Precomputing frequently used data                 advisor: Opening result 38 % Precomputing frequently used data                 advisor: Opening result 41 % Precomputing frequently used data                 advisor: Opening result 43 % Precomputing frequently used data                 advisor: Opening result 43 % Updating precomputed scalar metrics               advisor: Opening result 45 % Updating precomputed scalar metrics               advisor: Opening result 45 % Discarding redundant overtime data                advisor: Opening result 48 % Discarding redundant overtime data                advisor: Opening result 48 % Saving the result                                 advisor: Opening result 51 % Saving the result                                 advisor: Opening result 53 % Saving the result                                 advisor: Opening result 75 % Saving the result                                 advisor: Opening result 75 % Preparing data for display of survey call tree    advisor: Opening result 75 % Resolving module symbols                          advisor: Opening result 75 % Resolving bottom user stack information           advisor: Opening result 75 % Resolving thread name information                 advisor: Opening result 75 % Resolving call target names for dynamic code      advisor: Opening result 75 % Precomputing frequently used data                 advisor: Opening result 76 % Precomputing frequently used data                 advisor: Opening result 77 % Precomputing frequently used data                 advisor: Opening result 88 % Precomputing frequently used data                 advisor: Opening result 100 % Precomputing frequently used data                advisor: Opening result 100 % done                                             
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  1 % done                              advisor: Preparing frequently used data  1 % done                              
+advisor: Preparing frequently used data 100 % done                             
+
+Program Elapsed Time: 7.00s
+
+CPU Time: 7.00s
+Time in 13 Vectorized Loops: 4.75s
+
+Intel(R) Advisor Command Line Tool
+Copyright (C) 2009-2024 Intel Corporation. All rights reserved.
+advisor: Opening result  0 %                                                   advisor: Opening result  0 % Preparing data for display of survey call tree    advisor: Opening result  2 % Preparing data for display of survey call tree    advisor: Opening result 25 % Preparing data for display of survey call tree    advisor: Opening result 25 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  1 % done                              advisor: Preparing frequently used data  1 % done                              
+advisor: Preparing frequently used data 100 % done                             
+advisor: Warning: The Survey results have been collected with different application parameters: "--nx" "1200" "--ny" "400" "--steps" "5500" "--quiet" .
+advisor: Collection started.
+CSV_SUMMARY,v3_mpi_overlap_hybrid,1200,400,403200,48,1,48,300,0.048788,0.963996,125.478,70.267,0.000000,0.778589,0.000000,0.276784,0.635177,1.441961456686e+00,2.994387104628e+00,3.780401666493e-02,1.366908992751e+00
+advisor: Opening result  0 % done                                              advisor: Opening result  0 % Finalizing results                                advisor: Opening result  0 % Finalizing the result                             advisor: Opening result  0 % Loading raw data to the database                  advisor: Opening result  0 % Loading 'bandwidth_1798569669.hpc' file           advisor: Opening result 11 % Loading 'bandwidth_1798569669.hpc' file           advisor: Opening result 11 % Loading 'tripcounts_3266256_0.tcs' file           advisor: Opening result 23 % Loading 'tripcounts_3266256_0.tcs' file           advisor: Opening result 23 % Updating precomputed scalar metrics               advisor: Opening result 26 % Updating precomputed scalar metrics               advisor: Opening result 26 % Processing profile metrics and debug information  advisor: Opening result 26 % Setting data model parameters                     advisor: Opening result 26 % Resolving module symbols                          advisor: Opening result 41 % Resolving module symbols                          advisor: Opening result 41 % Processing profile metrics and debug information  advisor: Opening result 41 % Resolving FLOP information                        advisor: Opening result 45 % Resolving FLOP information                        advisor: Opening result 45 % Calculating function call count                   advisor: Opening result 49 % Calculating function call count                   advisor: Opening result 49 % Processing information for light dynamic instructiadvisor: Opening result 52 % Processing information for light dynamic instructiadvisor: Opening result 52 % Setting data model parameters                     advisor: Opening result 53 % Setting data model parameters                     advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 53 % Precomputing frequently used data                 advisor: Opening result 65 % Precomputing frequently used data                 advisor: Opening result 65 % Updating precomputed scalar metrics               advisor: Opening result 68 % Updating precomputed scalar metrics               advisor: Opening result 68 % Discarding redundant overtime data                advisor: Opening result 72 % Discarding redundant overtime data                advisor: Opening result 72 % Saving the result                                 advisor: Opening result 74 % Saving the result                                 advisor: Opening result 74 % Preparing data for display of survey call tree    advisor: Opening result 77 % Preparing data for display of survey call tree    advisor: Opening result 88 % Preparing data for display of survey call tree    advisor: Opening result 99 % Preparing data for display of survey call tree    advisor: Opening result 99 % done                                              
+advisor: Preparing frequently used data  0 % done                              advisor: Preparing frequently used data  1 % done                              advisor: Preparing frequently used data  1 % done                              
+advisor: Preparing frequently used data 100 % done                             
+
+Program Elapsed Time: 7.00s
+
+CPU Time: 7.00s
+Time in 13 Vectorized Loops: 4.75s
+GFLOPS: 0.22
+GINTOPS: 0.01
+
+CSV_SUMMARY,v3_mpi_overlap_hybrid,1200,400,403200,48,1,48,5500,0.828878,6.365195,348.395,195.101,0.000000,5.868673,0.000000,0.253320,0.582938,1.964351707840e+00,2.844005305765e+00,3.566074579681e-01,2.733979808828e+00
+Intel(R) VTune(TM) Profiler 2024.2.1 collection completed successfully. Use the "aps --report /tmp/ipm_v3_mpi_overlap_hybrid_190017/aps_mpi" command to generate textual and HTML reports for the profiling session.
+All profiling reports saved in results/profiling/:
+total 285K
+-rw-r--r-- 1 samirs samirs 2.6K Dec 30 00:02 advisor_v0_baseline_roofs.csv
+-rw-r--r-- 1 samirs samirs  954 Dec 30 00:02 advisor_v0_baseline_summary.txt
+-rw-r--r-- 1 samirs samirs  24K Dec 30 00:02 advisor_v0_baseline_survey.csv
+-rw-r--r-- 1 samirs samirs 2.6K Dec 30 00:05 advisor_v1_soa_memory_roofs.csv
+-rw-r--r-- 1 samirs samirs  970 Dec 30 00:05 advisor_v1_soa_memory_summary.txt
+-rw-r--r-- 1 samirs samirs  22K Dec 30 00:05 advisor_v1_soa_memory_survey.csv
+-rw-r--r-- 1 samirs samirs 2.6K Dec 30 00:08 advisor_v2_avx512_simd_roofs.csv
+-rw-r--r-- 1 samirs samirs 1013 Dec 30 00:08 advisor_v2_avx512_simd_summary.txt
+-rw-r--r-- 1 samirs samirs  22K Dec 30 00:08 advisor_v2_avx512_simd_survey.csv
+-rw-r--r-- 1 samirs samirs 2.6K Dec 30 00:11 advisor_v3_mpi_overlap_hybrid_roofs.csv
+-rw-r--r-- 1 samirs samirs 1.1K Dec 30 00:11 advisor_v3_mpi_overlap_hybrid_summary.txt
+-rw-r--r-- 1 samirs samirs  32K Dec 30 00:11 advisor_v3_mpi_overlap_hybrid_survey.csv
+-rw-r--r-- 1 samirs samirs 7.3K Dec 30 00:02 mpi_ipm_v0_baseline.txt
+-rw-r--r-- 1 samirs samirs 7.5K Dec 30 00:05 mpi_ipm_v1_soa_memory.txt
+-rw-r--r-- 1 samirs samirs 7.4K Dec 30 00:08 mpi_ipm_v2_avx512_simd.txt
+-rw-r--r-- 1 samirs samirs 7.9K Dec 30 00:11 mpi_ipm_v3_mpi_overlap_hybrid.txt
+-rw-r--r-- 1 samirs samirs  80K Dec 30 00:11 slurm_profile_190017.log
+-rw-r--r-- 1 samirs samirs 3.8K Dec 30 00:00 vtune_v0_baseline_hotspots.csv
+-rw-r--r-- 1 samirs samirs 3.2K Dec 30 00:00 vtune_v0_baseline_summary.txt
+-rw-r--r-- 1 samirs samirs 3.3K Dec 30 00:04 vtune_v1_soa_memory_hotspots.csv
+-rw-r--r-- 1 samirs samirs 3.2K Dec 30 00:03 vtune_v1_soa_memory_summary.txt
+-rw-r--r-- 1 samirs samirs 3.5K Dec 30 00:07 vtune_v2_avx512_simd_hotspots.csv
+-rw-r--r-- 1 samirs samirs 3.3K Dec 30 00:06 vtune_v2_avx512_simd_summary.txt
+-rw-r--r-- 1 samirs samirs 9.9K Dec 30 00:10 vtune_v3_mpi_overlap_hybrid_hotspots.csv
+-rw-r--r-- 1 samirs samirs 3.5K Dec 30 00:09 vtune_v3_mpi_overlap_hybrid_summary.txt

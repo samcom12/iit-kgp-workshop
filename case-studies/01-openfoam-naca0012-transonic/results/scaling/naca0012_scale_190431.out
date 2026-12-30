@@ -1,0 +1,52 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190431
+SLURM_JOB_NAME = naca0012_scale
+SLURM_JOB_NODELIST = cbcn[1957-1960]
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 3898916
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 192
+SLURM_TASK_PID = 3898916
+==========================================
+Allocated nodes (4): cbcn1957 cbcn1958 cbcn1959 cbcn1960
+endTime         400;
+writeInterval   1000;
+writeInterval   400;
+method          scotch;
+=== Building 320k mesh once ===
+    cells:            320000
+Mesh OK.
+=== Strong scaling run: NP=4 on 1 node(s) (cbcn1957, ppn=4) ===
+numberOfSubdomains 4;
+=== Strong scaling run: NP=8 on 1 node(s) (cbcn1957, ppn=8) ===
+numberOfSubdomains 8;
+=== Strong scaling run: NP=16 on 1 node(s) (cbcn1957, ppn=16) ===
+numberOfSubdomains 16;
+=== Strong scaling run: NP=24 on 1 node(s) (cbcn1957, ppn=24) ===
+numberOfSubdomains 24;
+=== Strong scaling run: NP=48 on 1 node(s) (cbcn1957, ppn=48) ===
+numberOfSubdomains 48;
+=== Strong scaling run: NP=96 on 2 node(s) (cbcn1957,cbcn1958, ppn=48) ===
+numberOfSubdomains 96;
+=== Strong scaling run: NP=192 on 4 node(s) (cbcn1957,cbcn1958,cbcn1959,cbcn1960, ppn=48) ===
+numberOfSubdomains 192;
+cores,nodes,cells,iters,exec_time_s,clock_time_s,wall_time_s,cells_per_rank,cells_per_sec,speedup_vs_base,efficiency_pct
+4,1,320000,400,201.410,203.0,205.6480,80000.0,635519.6,1.000,100.00
+8,1,320000,400,101.240,102.0,103.3493,40000.0,1264322.4,1.989,99.47
+16,1,320000,400,53.340,54.0,55.4349,20000.0,2399700.0,3.776,94.40
+24,1,320000,400,39.210,39.0,41.2496,13333.3,3264473.3,5.137,85.61
+48,1,320000,400,28.420,36.0,38.7510,6666.7,4503870.5,7.087,59.06
+96,2,320000,400,26.550,35.0,55.6785,3333.3,4821092.3,7.586,31.61
+192,4,320000,400,26.080,35.0,55.1427,1666.7,4907975.5,7.723,16.09
+
+=== Strong scaling sweep saved to /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/results/scaling/openfoam_strong_scaling.csv ===

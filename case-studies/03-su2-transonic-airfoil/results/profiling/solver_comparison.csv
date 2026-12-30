@@ -1,0 +1,4 @@
+case,conv_method,linear_solver,precond,iterations,wall_time_s,iter_per_sec,final_rms_rho,cl,cd,mpi_pct
+jst_fgmres,JST,FGMRES,ILU,600,10.0158,59.9053,-2.9743,0.343809,0.021474,55.65
+roe_fgmres,ROE,FGMRES,ILU,600,9.9202,60.4827,-3.2639,0.351842,0.023416,54.89
+roe_bcgstab,ROE,BCGSTAB,ILU,600,10.6406,56.3878,-3.6760,0.359007,0.023512,50.90

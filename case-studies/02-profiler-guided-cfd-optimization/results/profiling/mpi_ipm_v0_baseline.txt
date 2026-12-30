@@ -1,0 +1,79 @@
+Loading   0.0%Loading   2.08%Loading   4.17%Loading   6.25%Loading   8.33%Loading  10.42%Loading  12.50%Loading  14.58%Loading  16.67%Loading  18.75%Loading  20.83%Loading  22.92%Loading  25.00%Loading  27.08%Loading  29.17%Loading  31.25%Loading  33.33%Loading  35.42%Loading  37.50%Loading  39.58%Loading  41.67%Loading  43.75%Loading  45.83%Loading  47.92%Loading  50.00%Loading  52.08%Loading  54.17%Loading  56.25%Loading  58.33%Loading  60.42%Loading  62.50%Loading  64.58%Loading  66.67%Loading  68.75%Loading  70.83%Loading  72.92%Loading  75.00%Loading  77.08%Loading  79.17%Loading  81.25%Loading  83.33%Loading  85.42%Loading  87.50%Loading  89.58%Loading  91.67%Loading  93.75%Loading  95.83%Loading  97.92%Loading 100.00%Finalizing...| Summary information
+|--------------------------------------------------------------------
+  Application                   : v0_baseline
+  Report creation date          : 2026-12-30 00:02:03
+  Number of ranks               : 48
+  Ranks per node                : 48
+  Used statistics               : /tmp/ipm_v0_baseline_190017/aps_mpi
+|
+| Your application might underutilize the available logical CPU cores
+| because of insufficient parallel work, blocking on synchronization, or too much I/O. Perform function or source line-level profiling with tools like Intel(R) VTune(TM) Profiler to discover why the CPU is underutilized.
+|
+  Elapsed Time:                               7.17 s
+  MPI Time:                                   1.44 s            20.15% of Elapsed Time
+| Your application is MPI bound. This may be caused by high busy wait time
+| inside the library (imbalance), non-optimal communication schema or MPI
+| library settings. Explore the MPI Imbalance metric if it is available or use
+| MPI profiling tools like Intel(R) Trace Analyzer and Collector to explore
+| possible performance bottlenecks.
+    MPI Imbalance:                            0.78 s            10.85% of Elapsed Time
+| The application workload is not well balanced between MPI ranks.For more
+| details about the MPI communication scheme use Intel(R) Trace Analyzer and
+| Collector.
+    Top 5 MPI functions (avg time):
+        MPI_Allreduce:                        0.57 s             7.91% of Elapsed Time
+        MPI_Sendrecv:                         0.43 s             6.05% of Elapsed Time
+        MPI_Init:                             0.43 s             6.01% of Elapsed Time
+        MPI_Barrier:                          0.01 s             0.09% of Elapsed Time
+        MPI_Cart_create:                      0.00 s             0.06% of Elapsed Time
+ Disk I/O Bound:                              0.00 s             0.01% of Elapsed Time
+      Disk read:                              12.6 KB
+      Disk write:                              0.0 KB
+ Memory Footprint:
+ Resident:
+       Per node:
+           Peak resident set size    :         3498.00 MB (node cbcn0123)
+           Average resident set size :         3498.00 MB
+       Per rank:
+           Peak resident set size    :           74.00 MB (rank 0)
+           Average resident set size :           72.88 MB
+ Virtual:
+       Per node:
+           Peak memory consumption    :       295190.00 MB (node cbcn0123)
+           Average memory consumption :       295190.00 MB
+       Per rank:
+           Peak memory consumption    :         6154.00 MB (rank 47)
+           Average memory consumption :         6149.79 MB
+| Message Sizes summary for all Ranks
+|-----------------------------------------------------------------------------------------------------
+| Message size(B)       Volume(MB)        Volume(%)        Transfers        Time(sec)          Time(%)
+|-----------------------------------------------------------------------------------------------------
+                8             1.08             0.03           134448            27.13            56.11
+             6400          3440.64            99.97           537600            20.80            43.01
+                0             0.00             0.00            67296             0.32             0.67
+               64             0.00             0.00               48             0.07             0.14
+               48             0.00             0.00               48             0.03             0.06
+               16             0.00             0.00               48             0.01             0.01
+|=====================================================================================================
+| TOTAL                    3441.72           100.00           739488            48.35           100.00
+|
+| % - percentage of MPI functions total time
+| Function summary for all Ranks
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------
+|           Function              Time(sec)          Time(%)        Imbalance(sec)          Imbalance(%)       Volume(MB)        Volume(%)             Calls
+|-----------------------------------------------------------------------------------------------------------------------------------------------------------
+             MPI_Allreduce            27.21            39.25                 25.04                36.13              1.08             0.03            134544
+              MPI_Sendrecv            20.80            30.01                 12.18                17.58           3440.64            99.97            537600
+                  MPI_Init            20.67            29.82                  0.00                 0.00              0.00             0.00                48
+               MPI_Barrier             0.32             0.47                  0.05                 0.07              0.00             0.00             67296
+           MPI_Cart_create             0.19             0.28                  0.05                 0.07              0.00             0.00                48
+              MPI_Finalize             0.05             0.07                  0.00                 0.00              0.00             0.00                48
+             MPI_Comm_free             0.03             0.04                  0.00                 0.00              0.00             0.00                48
+                MPI_Reduce             0.03             0.04                  0.00                 0.01              0.00             0.00                48
+             MPI_Comm_rank             0.01             0.01                  0.00                 0.00              0.00             0.00                96
+             MPI_Comm_size             0.00             0.00                  0.00                 0.00              0.00             0.00                96
+            MPI_Cart_shift             0.00             0.00                  0.00                 0.00              0.00             0.00                96
+           MPI_Cart_coords             0.00             0.00                  0.00                 0.00              0.00             0.00                48
+|===========================================================================================================================================================
+| TOTAL                               69.31           100.00                 37.33                53.86           3441.72           100.00            740016
+

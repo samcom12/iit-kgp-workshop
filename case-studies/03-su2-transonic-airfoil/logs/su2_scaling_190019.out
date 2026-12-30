@@ -1,0 +1,55 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190019
+SLURM_JOB_NAME = su2_scaling
+SLURM_JOB_NODELIST = cbcn[0703,0705,0709,0721]
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 1429903
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 192
+SLURM_TASK_PID = 1429903
+==========================================
+============================================================
+SU2 Strong Scaling Benchmark
+Job ID         : 190019
+Allocated Nodes: cbcn[0703,0705,0709,0721] (4 nodes)
+Mesh           : /home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil/meshes/naca0012_fine.su2 (288000 cells, 289100 nodes)
+Fixed Iters    : 200
+Rank Sweep     : 4 8 16 24 48 96 192
+Output CSV     : /home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil/results/scaling/su2_strong_scaling.csv
+Start Time     : Wed Dec 30 00:04:01 IST 2026
+============================================================
+[Scaling] Running np=4 (nodes=1, ppn=4)...
+  -> np=4: wall=70.2861s | solver=68.2300s | iter/s=2.9313 | wall_speedup=1.0000x (100.00%) | solver_speedup=1.0000x (100.00%) | CL=0.165952
+[Scaling] Running np=8 (nodes=1, ppn=8)...
+  -> np=8: wall=37.0725s | solver=35.4970s | iter/s=5.6343 | wall_speedup=1.8959x (94.80%) | solver_speedup=1.9221x (96.10%) | CL=0.156149
+[Scaling] Running np=16 (nodes=1, ppn=16)...
+  -> np=16: wall=20.7427s | solver=19.3227s | iter/s=10.3505 | wall_speedup=3.3885x (84.71%) | solver_speedup=3.5311x (88.28%) | CL=0.167940
+[Scaling] Running np=24 (nodes=1, ppn=24)...
+  -> np=24: wall=15.1017s | solver=13.6224s | iter/s=14.6817 | wall_speedup=4.6542x (77.57%) | solver_speedup=5.0087x (83.48%) | CL=0.151142
+[Scaling] Running np=48 (nodes=1, ppn=48)...
+  -> np=48: wall=12.8804s | solver=10.9678s | iter/s=18.2352 | wall_speedup=5.4568x (45.47%) | solver_speedup=6.2209x (51.84%) | CL=0.144036
+[Scaling] Running np=96 (nodes=2, ppn=48)...
+  -> np=96: wall=9.3989s | solver=6.4533s | iter/s=30.9920 | wall_speedup=7.4781x (31.16%) | solver_speedup=10.5729x (44.05%) | CL=0.147168
+[Scaling] Running np=192 (nodes=4, ppn=48)...
+  -> np=192: wall=9.4834s | solver=4.6375s | iter/s=43.1271 | wall_speedup=7.4115x (15.44%) | solver_speedup=14.7127x (30.65%) | CL=0.141926
+============================================================
+Strong Scaling Completed at Wed Dec 30 00:07:02 IST 2026
+ranks,nodes,ppn,mesh_cells,mesh_nodes,iterations,wall_time_s,solver_time_s,iter_per_sec,cells_iter_per_sec,speedup_vs_base,efficiency_pct,solver_speedup,solver_efficiency_pct,final_rms_rho,cl,cd
+4,1,4,288000,289100,200,70.2861,68.2300,2.9313,844203.4,1.0000,100.00,1.0000,100.00,-2.7788,0.165952,0.032478
+8,1,8,288000,289100,200,37.0725,35.4970,5.6343,1622672.3,1.8959,94.80,1.9221,96.10,-2.7923,0.156149,0.034255
+16,1,16,288000,289100,200,20.7427,19.3227,10.3505,2980949.9,3.3885,84.71,3.5311,88.28,-2.7907,0.167940,0.032191
+24,1,24,288000,289100,200,15.1017,13.6224,14.6817,4228329.8,4.6542,77.57,5.0087,83.48,-2.8026,0.151142,0.035876
+48,1,48,288000,289100,200,12.8804,10.9678,18.2352,5251736.9,5.4568,45.47,6.2209,51.84,-2.8117,0.144036,0.039240
+96,2,48,288000,289100,200,9.3989,6.4533,30.9920,8925707.4,7.4781,31.16,10.5729,44.05,-2.8022,0.147168,0.037587
+192,4,48,288000,289100,200,9.4834,4.6375,43.1271,12420619.1,7.4115,15.44,14.7127,30.65,-2.7963,0.141926,0.040675
+============================================================

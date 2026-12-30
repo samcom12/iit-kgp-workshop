@@ -1,0 +1,97 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190439
+SLURM_JOB_NAME = naca0012_aps_aoa
+SLURM_JOB_NODELIST = cbcn0155
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 2548270
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 48
+SLURM_TASK_PID = 2548270
+==========================================
+=== Step 2A: Intel APS MPI Profiling (48 ranks, 300 iters) ===
+endTime         300;
+writeInterval   1000;
+writeInterval   300;
+numberOfSubdomains 48;
+method          scotch;
+Elapsed=0.00s MPI=0.00s | Parsed 0 MPI routines -> /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/results/profiling/mpi_stats_summary.csv
+mpi_call,time_sec,calls,pct_mpi_time,pct_wall_time
+
+=== Step 2B: 5-point AoA Sweep (0, 2, 4, 6, 8 deg) ===
+>>> Running aoa_sweep_array.sbatch with SLURM_ARRAY_TASK_ID=0
+Uinlet          ( 260 0 0 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( 0 0 1 );
+dragDir         ( 1 0 0 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 0 deg | U = (260.000000, 0, 0.000000) ===
+AoA result: {'aoa_deg': '0.0', 'Cl': '0.453088', 'Cd': '-0.001979', 'L_over_D': '-228.9719', 'CmPitch': '0.010166', 'Ma_max': '1.5360', 'yplus_avg': '177.88', 'iters': 600, 'exec_time_s': '42.110'}
+=== AoA = 0 deg completed ===
+>>> Running aoa_sweep_array.sbatch with SLURM_ARRAY_TASK_ID=1
+Uinlet          ( 259.842 0 9.07387 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.034899 0 0.999391 );
+dragDir         ( 0.999391 0 0.034899 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 2 deg | U = (259.841615, 0, 9.073869) ===
+AoA result: {'aoa_deg': '2.0', 'Cl': '0.452778', 'Cd': '0.013830', 'L_over_D': '32.7380', 'CmPitch': '0.010166', 'Ma_max': '1.5328', 'yplus_avg': '178.16', 'iters': 600, 'exec_time_s': '40.470'}
+=== AoA = 2 deg completed ===
+>>> Running aoa_sweep_array.sbatch with SLURM_ARRAY_TASK_ID=2
+Uinlet          ( 259.367 0 18.1367 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.069756 0 0.997564 );
+dragDir         ( 0.997564 0 0.069756 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 4 deg | U = (259.366653, 0, 18.136683) ===
+AoA result: {'aoa_deg': '4.0', 'Cl': '0.452111', 'Cd': '0.029626', 'L_over_D': '15.2606', 'CmPitch': '0.010154', 'Ma_max': '1.5328', 'yplus_avg': '177.94', 'iters': 600, 'exec_time_s': '40.740'}
+=== AoA = 4 deg completed ===
+>>> Running aoa_sweep_array.sbatch with SLURM_ARRAY_TASK_ID=3
+Uinlet          ( 258.576 0 27.1774 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.104528 0 0.994522 );
+dragDir         ( 0.994522 0 0.104528 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 6 deg | U = (258.575693, 0, 27.177400) ===
+AoA result: {'aoa_deg': '6.0', 'Cl': '0.451185', 'Cd': '0.045438', 'L_over_D': '9.9297', 'CmPitch': '0.010023', 'Ma_max': '1.5415', 'yplus_avg': '177.92', 'iters': 600, 'exec_time_s': '40.130'}
+=== AoA = 6 deg completed ===
+>>> Running aoa_sweep_array.sbatch with SLURM_ARRAY_TASK_ID=4
+Uinlet          ( 257.47 0 36.185 );
+endTime         600;
+writeInterval   600;
+writeInterval   1;
+liftDir         ( -0.139173 0 0.990268 );
+dragDir         ( 0.990268 0 0.139173 );
+numberOfSubdomains 48;
+method          scotch;
+=== Running AoA = 8 deg | U = (257.469698, 0, 36.185006) ===
+AoA result: {'aoa_deg': '8.0', 'Cl': '0.448970', 'Cd': '0.061102', 'L_over_D': '7.3478', 'CmPitch': '0.010173', 'Ma_max': '1.5376', 'yplus_avg': '178.06', 'iters': 600, 'exec_time_s': '38.910'}
+=== AoA = 8 deg completed ===
+=== Final aoa_polar.csv ===
+aoa_deg,Cl,Cd,L_over_D,CmPitch,Ma_max,yplus_avg,iters,exec_time_s
+0.0,0.453088,-0.001979,-228.9719,0.010166,1.5360,177.88,600,42.110
+2.0,0.452778,0.013830,32.7380,0.010166,1.5328,178.16,600,40.470
+4.0,0.452111,0.029626,15.2606,0.010154,1.5328,177.94,600,40.740
+6.0,0.451185,0.045438,9.9297,0.010023,1.5415,177.92,600,40.130
+8.0,0.448970,0.061102,7.3478,0.010173,1.5376,178.06,600,38.910

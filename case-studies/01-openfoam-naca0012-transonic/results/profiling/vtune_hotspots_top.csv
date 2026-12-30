@@ -1,0 +1,21 @@
+short_name,function_full,module,cpu_time_s,cpu_pct
+PMPI_Allreduce [MPI],PMPI_Allreduce,libmpi.so.12,2.8283,13.11
+PMPI_Waitall [MPI],PMPI_Waitall,libmpi.so.12,2.0106,9.32
+fv::cellLimitedGrad::calcGrad,"Foam::fv::cellLimitedGrad<Foam::Vector<double>, Foam::fv::gradientLimiters::minmod>::calcGrad",libfiniteVolume.so,1.0503,4.87
+GaussSeidelSmoother::smooth,Foam::GaussSeidelSmoother::smooth,libOpenFOAM.so,0.9087,4.21
+internal_Isend [MPI],internal_Isend,libmpi.so.12,0.8895,4.12
+DICSmoother::smooth,Foam::DICSmoother::smooth,libOpenFOAM.so,0.8876,4.11
+lduMatrix::Amul,Foam::lduMatrix::Amul,libOpenFOAM.so,0.7998,3.71
+fv::gaussGrad::calcGrad,Foam::fv::gaussGrad<Foam::Vector<double>>::calcGrad,libfiniteVolume.so,0.6701,3.11
+fv::cellLimitedGrad::calcGrad,"Foam::fv::cellLimitedGrad<double, Foam::fv::gradientLimiters::minmod>::calcGrad",libfiniteVolume.so,0.6600,3.06
+lduMatrix::residual,Foam::lduMatrix::residual,libOpenFOAM.so,0.5398,2.50
+surfaceInterpolationScheme::dotInterpolate,Foam::surfaceInterpolationScheme<Foam::Vector<double>>::dotInterpolate<Foam::geometricOneField>,rhoSimpleFoam,0.3501,1.62
+operator new,operator new,libstdc++.so.6,0.2901,1.34
+__memcpy_evex_unaligned_erms,__memcpy_evex_unaligned_erms,libc.so.6,0.2900,1.34
+DICPreconditioner::precondition,Foam::DICPreconditioner::precondition,libOpenFOAM.so,0.2898,1.34
+surfaceInterpolationScheme::dotInterpolate,Foam::surfaceInterpolationScheme<double>::dotInterpolate<Foam::geometricOneField>,libfiniteVolume.so,0.2701,1.25
+PCG::scalarSolve,Foam::PCG::scalarSolve,libOpenFOAM.so,0.2599,1.20
+std::__ostream_insert,"std::__ostream_insert<char, std::char_traits<char>>",libstdc++.so.6,0.2500,1.16
+fv::gaussGrad::calcGrad,Foam::fv::gaussGrad<double>::calcGrad,libfiniteVolume.so,0.2500,1.16
+surfaceInterpolationScheme::dotInterpol...,"Foam::surfaceInterpolationScheme<Foam::Vector<double>>::dotInterpolate<Foam::GeometricField<Foam::Vector<double>, Foam::fvsPatchField, Foam::surfaceMesh>>",libfiniteVolume.so,0.2404,1.11
+multiply,Foam::multiply,libOpenFOAM.so,0.2001,0.93

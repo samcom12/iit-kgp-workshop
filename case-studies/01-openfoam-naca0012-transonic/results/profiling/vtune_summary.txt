@@ -1,0 +1,51 @@
+vtune: Using result path `/home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/.work_prof_190078/vtune_rank0.cbcn0012'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions 50 % Finalizing results                               vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Elapsed Time: 60.794s
+    CPU Time: 21.580s
+        Effective Time: 19.659s
+        Spin Time: 1.921s
+            MPI Busy Wait Time: 1.921s
+            Other: 0s
+        Overhead Time: 0s
+            Other: 0s
+    Total Thread Count: 1
+    Paused Time: 0s
+
+Top Hotspots
+Function                                                                                       Module              CPU Time  % of CPU Time(%)
+---------------------------------------------------------------------------------------------  ------------------  --------  ----------------
+PMPI_Allreduce                                                                                 libmpi.so.12          2.828s             13.1%
+PMPI_Waitall                                                                                   libmpi.so.12          2.011s              9.3%
+Foam::fv::cellLimitedGrad<Foam::Vector<double>, Foam::fv::gradientLimiters::minmod>::calcGrad  libfiniteVolume.so    1.050s              4.9%
+Foam::GaussSeidelSmoother::smooth                                                              libOpenFOAM.so        0.909s              4.2%
+internal_Isend                                                                                 libmpi.so.12          0.890s              4.1%
+[Others]                                                                                       N/A                  13.893s             64.4%
+Effective CPU Utilization: 0.9%
+ | The metric value is low, which may signal a poor logical CPU cores
+ | utilization caused by load imbalance, threading runtime overhead, contended
+ | synchronization, or thread/process underutilization. Explore sub-metrics to
+ | estimate the efficiency of MPI and OpenMP parallelism or run the Locks and
+ | Waits analysis to identify parallel bottlenecks for other parallel runtimes.
+ |
+    Average Effective CPU Utilization: 0.416 out of 48
+Collection and Platform Info
+    Application Command Line: rhoSimpleFoam "-parallel" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0012
+    Result Size: 11.9 MB 
+    Collection start time: 19:23:54 29/12/2026 UTC
+    Collection stop time: 19:24:55 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available
+
+If you want to skip descriptions of detected performance issues in the report,
+enter: vtune -report summary -report-knob show-issues=false -r <my_result_dir>.
+Alternatively, you may view the report in the csv format: vtune -report
+<report_name> -format=csv.
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            

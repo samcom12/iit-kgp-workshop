@@ -1,0 +1,107 @@
+/*--------------------------------*- C++ -*----------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:  v2512                                 |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       dictionary;
+    object      controlDict;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+application     rhoSimpleFoam;
+
+startFrom       latestTime;
+
+startTime       0;
+
+stopAt          endTime;
+
+endTime         800;
+
+deltaT          1;
+
+writeControl    timeStep;
+
+writeInterval   800;
+
+purgeWrite      0;
+
+writeFormat     ascii;
+
+writePrecision  8;
+
+writeCompression off;
+
+timeFormat      general;
+
+timePrecision   6;
+
+runTimeModifiable true;
+
+functions
+{
+    #includeFunc MachNo
+    #includeFunc solverInfo
+
+    forceCoeffs
+    {
+        type            forceCoeffs;
+        libs            ("libforces.so");
+
+        writeControl    timeStep;
+        writeInterval   1;
+        log             false;
+
+        patches         (aerofoil);
+        rho             rhoInf;
+        rhoInf          1.166402;
+        pRef            100000;
+        magUInf         260;
+        lRef            1.0;
+        Aref            0.1;
+
+        // Rotated to match AoA = 4.0 deg: U = (260*cos(4), 0, 260*sin(4))
+        liftDir         (-0.069756 0 0.997564);
+        dragDir         (0.997564 0 0.069756);
+        CofR            (0.25 0 0);
+        pitchAxis       (0 -1 0);
+    }
+
+    yPlus
+    {
+        type            yPlus;
+        libs            ("libfieldFunctionObjects.so");
+        executeControl  writeTime;
+        writeControl    writeTime;
+        log             true;
+    }
+
+    aerofoilSurface
+    {
+        type            surfaces;
+        libs            ("libsampling.so");
+        writeControl    writeTime;
+        surfaceFormat   raw;
+        interpolationScheme cell;
+
+        fields          (p);
+
+        surfaces
+        (
+            aerofoilWall
+            {
+                type        patch;
+                patches     (aerofoil);
+                interpolate false;
+            }
+        );
+    }
+}
+
+// ************************************************************************* //

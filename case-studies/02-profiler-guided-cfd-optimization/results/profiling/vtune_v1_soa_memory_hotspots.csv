@@ -1,0 +1,17 @@
+vtune: Using result path `/tmp/vt_v1_soa_memory_190017.cbcn0123'
+vtune: Executing actions  0 %                                                  vtune: Executing actions  0 % Finalizing results                               vtune: Executing actions 50 % Finalizing results                               vtune: Executing actions 50 % Generating a report                              vtune: Executing actions 50 % Setting data model parameters                    vtune: Executing actions 75 % Setting data model parameters                    vtune: Executing actions 75 % Generating a report                              Function,CPU Time,CPU Time:Effective Time,CPU Time:Spin Time,CPU Time:Spin Time:MPI Busy Wait Time,CPU Time:Spin Time:Other,CPU Time:Overhead Time,CPU Time:Overhead Time:Other,Module,Function (Full),Source File,Start Address
+(anonymous namespace)::hllc_flux_no_pow,3.299801,3.299801,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::hllc_flux_no_pow(double, double, double, double, double, double, double, double, double&, double&, double&, double&)",v1_soa_memory.cpp,0x4067f0
+(anonymous namespace)::reconstruct_muscl,0.860159,0.860159,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::reconstruct_muscl(aero::CartDomain const&, (anonymous namespace)::SoAFields&)",v1_soa_memory.cpp,0x404bc0
+(anonymous namespace)::compute_flux,0.779962,0.779962,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::compute_flux(aero::CartDomain const&, (anonymous namespace)::SoAFields&)",v1_soa_memory.cpp,0x405260
+(anonymous namespace)::update_state,0.480097,0.480097,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::update_state(aero::CartDomain const&, (anonymous namespace)::SoAFields&, double, int)",v1_soa_memory.cpp,0x405c30
+PMPI_Allreduce,0.379866,0.379866,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Allreduce,c_binding.c,0x153520
+PMPI_Sendrecv,0.280057,0.050018,0.230039,0.230039,0.0,0.0,0.0,libmpi.so.12,PMPI_Sendrecv,c_binding.c,0x238570
+(anonymous namespace)::compute_primitives,0.230035,0.230035,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::compute_primitives(aero::CartDomain const&, (anonymous namespace)::SoAFields&)",v1_soa_memory.cpp,0x4049c0
+PMPI_Init,0.160011,0.160011,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Init,c_binding.c,0x1d6320
+(anonymous namespace)::compute_dt_and_barrier,0.129976,0.129976,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::compute_dt_and_barrier(aero::CartDomain const&, (anonymous namespace)::SoAFields const&, double, double&)",v1_soa_memory.cpp,0x4038b0
+(anonymous namespace)::exchange_halo_blocking,0.060036,0.060036,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,"(anonymous namespace)::exchange_halo_blocking(aero::CartDomain const&, (anonymous namespace)::SoAFields&)",v1_soa_memory.cpp,0x403d20
+__intel_avx_rep_memcpy,0.060011,0.060011,0.0,0.0,0.0,0.0,0.0,v1_soa_memory,__intel_avx_rep_memcpy,[Unknown],0x40b7a0
+func@0x52000,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,func@0x52000,[Unknown],0x52000
+pthread_create,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,pthread_create,[Unknown],0x8b480
+PMPI_Cart_create,0.009989,0.009989,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Cart_create,c_binding.c,0x2b1b30
+vtune: Executing actions 100 % Generating a report                             vtune: Executing actions 100 % done                                            

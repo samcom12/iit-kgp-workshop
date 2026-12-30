@@ -1,0 +1,71 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190430
+SLURM_JOB_NAME = naca0012_base
+SLURM_JOB_NODELIST = cbcn0155
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 2534701
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 48
+SLURM_TASK_PID = 2534701
+==========================================
+=== Building 320k extruded hexahedral mesh on cbcn0155 ===
+    cells:            320000
+    Max aspect ratio = 107.75508 OK.
+    Mesh non-orthogonality Max: 36.506243 average: 5.4257209
+    Max skewness = 0.41720937 OK.
+Mesh OK.
+=== Decomposing mesh across 48 MPI ranks (scotch) ===
+numberOfSubdomains 48;
+method          scotch;
+=== Running rhoSimpleFoam -parallel (48 ranks, M_inf=0.75, AoA=4.0 deg) ===
+Solver wall elapsed: 70.781 s
+=== Reconstructing latest time step and extracting CSV metrics ===
+Baseline summary: {
+  "cells": 320000,
+  "iters": 800,
+  "latest_time_dir": "800",
+  "exec_time_s": 50.41,
+  "clock_time_s": 66.0,
+  "wall_time_s": 70.781,
+  "Cd": 0.035841579,
+  "Cl": 0.472841583,
+  "L_over_D": 13.192543302849465,
+  "CmPitch": 0.0081511515,
+  "Ma_min": 0.066736834,
+  "Ma_max": 3.8589328,
+  "p_min_Pa": 10000.0,
+  "p_max_Pa": 146280.43,
+  "T_min_K": 101.0,
+  "T_max_K": 383.35167,
+  "yplus": {
+    "min": 11.571268,
+    "max": 1873.9204,
+    "avg": 326.2815
+  },
+  "final_residuals": {
+    "Ux_init": 0.0014310103,
+    "Uz_init": 0.0012879235,
+    "e_init": 0.0046693392,
+    "p_init": 0.07934083,
+    "k_init": 0.004448009,
+    "omega_init": 0.00098030884
+  }
+}
+=== Rendering ParaView 2D Mach & Pressure Contour Visualization ===
+Rendering /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/.work_baseline_190430/case.foam at Time=800.0, available timesteps=[800.0]
+(  37.775s) [pvbatch         ]vtkXOpenGLRenderWindow.:1450  WARN| bad X server connection. DISPLAY=localhost:13.0
+Saved ParaView visualization: /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/results/visualizations/naca0012_mach_pressure_contours.png
+(  54.442s) [pvbatch         ]     vtkOpenGLState.cxx:1862  WARN| There are still active textures when there should not be.
+(  54.442s) [pvbatch         ]     vtkOpenGLState.cxx:1867  WARN| Leaked for texture object: 0x2de36450
+(  54.442s) [pvbatch         ]     vtkOpenGLState.cxx:1867  WARN| Leaked for texture object: 0x31f941d0
+=== Baseline workflow completed successfully ===

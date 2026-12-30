@@ -1,0 +1,63 @@
+Function,CPU Time,CPU Time:Effective Time,CPU Time:Spin Time,CPU Time:Spin Time:MPI Busy Wait Time,CPU Time:Spin Time:Other,CPU Time:Overhead Time,CPU Time:Overhead Time:Other,Module,Function (Full),Source File,Start Address
+CSysMatrix<double>::ComputeILUPreconditioner,0.900043,0.900043,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSysMatrix<double>::ComputeILUPreconditioner(CSysVector<double> const&, CSysVector<double>&, CGeometry*, CConfig const*) const",[Unknown],0xfccb30
+open,0.720000,0.720000,0.0,0.0,0.0,0.0,0.0,libc.so.6,open,[Unknown],0xfed70
+CSysMatrix<double>::MatrixVectorProduct,0.670000,0.670000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSysMatrix<double>::MatrixVectorProduct(CSysVector<double> const&, CSysVector<double>&, CGeometry*, CConfig const*) const",[Unknown],0xfcc860
+PMPI_Allreduce,0.459947,0.459947,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Allreduce,c_binding.c,0x153520
+"CRoeBase<CRoeScheme<CNoViscousFlux<(unsigned long)2>>, CNoViscousFlux<(unsigned long)2>>::ComputeFlux",0.260017,0.260017,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CRoeBase<CRoeScheme<CNoViscousFlux<(unsigned long)2>>, CNoViscousFlux<(unsigned long)2>>::ComputeFlux(simd::Array<unsigned long, (unsigned long)8>, CConfig const&, CGeometry const&, CVariable const&, UpdateType, simd::Array<double, (unsigned long)8>, CSysVector<double>&, CSysMatrix<double>&) const",[Unknown],0x8bd460
+CSysSolve<double>::BCGSTAB_LinSolver,0.220000,0.220000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSysSolve<double>::BCGSTAB_LinSolver(CSysVector<double> const&, CSysVector<double>&, CMatrixVectorProduct<double> const&, CPreconditioner<double> const&, double, unsigned long, double&, bool, CConfig const*) const",[Unknown],0xfc0650
+CSysMatrix<double>::BuildILUPreconditioner,0.200000,0.200000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,CSysMatrix<double>::BuildILUPreconditioner(void),[Unknown],0xfc9930
+PMPI_Init,0.199995,0.199995,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Init,c_binding.c,0x1d6320
+CSysMatrix<double>::MatrixInverse,0.120000,0.120000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSysMatrix<double>::MatrixInverse(double*, double*) const",[Unknown],0xfc6a10
+PMPI_Waitany,0.119993,0.0,0.119993,0.119993,0.0,0.0,0.0,libmpi.so.12,PMPI_Waitany,c_binding.c,0x260c90
+dlopen,0.110000,0.060012,0.049988,0.0,0.049988,0.0,0.0,libc.so.6,dlopen,[Unknown],0x878e0
+PMPI_Reduce,0.080000,0.080000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Reduce,c_binding.c,0x19ed30
+write,0.060000,0.060000,0.0,0.0,0.0,0.0,0.0,libc.so.6,write,[Unknown],0xff100
+PMPI_Allgather,0.060000,0.040000,0.020000,0.020000,0.0,0.0,0.0,libmpi.so.12,PMPI_Allgather,c_binding.c,0x14cc00
+__memset_evex_unaligned_erms,0.050000,0.050000,0.0,0.0,0.0,0.0,0.0,libc.so.6,__memset_evex_unaligned_erms,[Unknown],0x16c180
+"computeLimiters_impl<(unsigned long)2, (LIMITER)1, C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>, C3DContainerDecorator<C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>>>",0.050000,0.050000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"computeLimiters_impl<(unsigned long)2, (LIMITER)1, C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>, C3DContainerDecorator<C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>>>(CSolver*, MPI_QUANTITIES, PERIODIC_QUANTITIES, PERIODIC_QUANTITIES, CGeometry&, CConfig const&, unsigned long, unsigned long, C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0> const&, C3DContainerDecorator<C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>> const&, C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>&, C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>&, C2DContainer<unsigned long, double, (StorageType)0, (unsigned long)64, (unsigned long)0, (unsigned long)0>&)",[Unknown],0x7692b0
+CEulerVariable::SetPrimVar,0.040000,0.040000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CEulerVariable::SetPrimVar(unsigned long, CFluidModel*)",[Unknown],0x983260
+__memcmp_evex_movbe,0.040000,0.040000,0.0,0.0,0.0,0.0,0.0,libc.so.6,__memcmp_evex_movbe,[Unknown],0x16b300
+func@0x69614,0.040000,0.040000,0.0,0.0,0.0,0.0,0.0,libm.so.6,func@0x69614,[Unknown],0x69614
+internal_Isend,0.040000,0.040000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,internal_Isend,c_binding.c,0x1fe5a0
+CEulerSolver::PrepareImplicitIteration,0.030000,0.030000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CEulerSolver::PrepareImplicitIteration(CGeometry*, CSolver**, CConfig*)",[Unknown],0x68ea80
+CVariable::Set_OldSolution,0.030000,0.030000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,CVariable::Set_OldSolution(void),[Unknown],0x61d530
+CSysMatrixComms::Complete<double>,0.020000,0.020000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSysMatrixComms::Complete<double>(CSysVector<double>&, CGeometry*, CConfig const*, MPI_QUANTITIES)",[Unknown],0xfcc1c0
+__memcpy_evex_unaligned_erms,0.020000,0.020000,0.0,0.0,0.0,0.0,0.0,libc.so.6,__memcpy_evex_unaligned_erms,[Unknown],0x16b6c0
+"std::basic_ios<char, std::char_traits<char>>::init",0.019995,0.019995,0.0,0.0,0.0,0.0,0.0,libstdc++.so.6,"std::basic_ios<char, std::char_traits<char>>::init(std::basic_streambuf<char, std::char_traits<char>>*)",[Unknown],0x11cc60
+PMPI_Waitall,0.019792,0.010000,0.009792,0.009792,0.0,0.0,0.0,libmpi.so.12,PMPI_Waitall,c_binding.c,0x260450
+gk_malloc_init,0.010208,0.010208,0.0,0.0,0.0,0.0,0.0,SU2_CFD,gk_malloc_init,[Unknown],0x11a46d0
+main,0.010078,0.010078,0.0,0.0,0.0,0.0,0.0,SU2_CFD,main,[Unknown],0x46d1f0
+"std::getline<char, std::char_traits<char>, std::allocator<char>>",0.010005,0.010005,0.0,0.0,0.0,0.0,0.0,libstdc++.so.6,"std::getline<char, std::char_traits<char>, std::allocator<char>>(std::basic_istream<char, std::char_traits<char>>&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>&, char)",[Unknown],0xc8200
+ucp_ep_create,0.010005,0.010005,0.0,0.0,0.0,0.0,0.0,libucp.so.0,ucp_ep_create,[Unknown],0x37490
+CEulerSolver::CompleteImplicitIteration,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CEulerSolver::CompleteImplicitIteration(CGeometry*, CSolver**, CConfig*)",[Unknown],0x669830
+CEulerSolver::SetTime_Step,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CEulerSolver::SetTime_Step(CGeometry*, CSolver**, CConfig*, unsigned short, unsigned long)",[Unknown],0x66ab70
+"CFVMFlowSolverBase<CEulerVariable, (ENUM_REGIME)0>::EdgeFluxResidual",0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CFVMFlowSolverBase<CEulerVariable, (ENUM_REGIME)0>::EdgeFluxResidual(CGeometry const*, CSolver const** const, CConfig*)",[Unknown],0x7dae50
+"CFVMFlowSolverBase<CEulerVariable, (ENUM_REGIME)0>::SetPrimitive_Gradient_GG",0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CFVMFlowSolverBase<CEulerVariable, (ENUM_REGIME)0>::SetPrimitive_Gradient_GG(CGeometry*, CConfig const*, bool)",[Unknown],0x7ebc30
+CIdealGas::SetTDState_rhoe,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CIdealGas::SetTDState_rhoe(double, double)",[Unknown],0x940e90
+CNumerics::GetInviscidProjJac,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CNumerics::GetInviscidProjJac(double const*, double const*, double const*, double, double**) const",[Unknown],0x8460d0
+CNumerics::GetPMatrix,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CNumerics::GetPMatrix(double const*, double const*, double const*, double const*, double**) const",[Unknown],0x847780
+COptionScalar<double>::SetDefault,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,COptionScalar<double>::SetDefault(void),[Unknown],0xf61e50
+COutput::ConvergenceMonitoring,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"COutput::ConvergenceMonitoring(CConfig*, unsigned long)",[Unknown],0x5cfe90
+COutput::LoadDataIntoSorter,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"COutput::LoadDataIntoSorter(CConfig*, CGeometry*, CSolver**)",[Unknown],0x5ce460
+COutput::PostprocessHistoryData,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,COutput::PostprocessHistoryData(CConfig*),[Unknown],0x5df8c0
+CSolver::InitiateComms,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSolver::InitiateComms(CGeometry*, CConfig const*, MPI_QUANTITIES)",[Unknown],0x7f5b90
+CSysMatrixComms::Initiate<double>,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"CSysMatrixComms::Initiate<double>(CSysVector<double> const&, CGeometry*, CConfig const*, MPI_QUANTITIES)",[Unknown],0xfcba80
+PMPI_Barrier,0.010000,0.0,0.010000,0.010000,0.0,0.0,0.0,libmpi.so.12,PMPI_Barrier,c_binding.c,0x160d70
+PMPI_Comm_rank,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Comm_rank,c_binding.c,0x1b5720
+PMPI_Irecv,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,PMPI_Irecv,c_binding.c,0x1ec370
+[Outside any known module],0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,[Unknown],[Outside any known module],[Unknown],0x0
+_IO_file_write,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,_IO_file_write,[Unknown],0x82f90
+__close,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,__close,[Unknown],0xff7e0
+__printf_fp_l,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,__printf_fp_l,[Unknown],0x55e30
+_dl_open,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,ld-linux-x86-64.so.2,_dl_open,dl-open.c,0xd410
+_int_malloc,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,_int_malloc,[Unknown],0x997d0
+internal_Irecv,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libmpi.so.12,internal_Irecv,c_binding.c,0x1ec380
+malloc_consolidate,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc.so.6,malloc_consolidate,[Unknown],0x97c60
+memcmp,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc-dynamic.so,memcmp,[Unknown],0x69ce0
+memmove,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc-dynamic.so,memmove,[Unknown],0x69e90
+memset,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libc-dynamic.so,memset,[Unknown],0x6a3b0
+operator new,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libstdc++.so.6,operator new(unsigned long),[Unknown],0xadcb0
+"std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long>>::_M_insert_unique<unsigned long const&>",0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,SU2_CFD,"std::_Rb_tree<unsigned long, unsigned long, std::_Identity<unsigned long>, std::less<unsigned long>, std::allocator<unsigned long>>::_M_insert_unique<unsigned long const&>(unsigned long const&&&)",[Unknown],0x1005720
+std::istream::_M_extract<unsigned long>,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libstdc++.so.6,std::istream::_M_extract<unsigned long>(unsigned long&),[Unknown],0x121590
+ucp_worker_create,0.010000,0.010000,0.0,0.0,0.0,0.0,0.0,libucp.so.0,ucp_worker_create,[Unknown],0x4f810
+syscall,0.009922,0.009922,0.0,0.0,0.0,0.0,0.0,libc.so.6,syscall,[Unknown],0x1087d0

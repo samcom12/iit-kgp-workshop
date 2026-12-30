@@ -1,0 +1,33 @@
+==========================================
+SLURM_CLUSTER_NAME = rudra20pf-hpc
+SLURM_ARRAY_JOB_ID = 
+SLURM_ARRAY_TASK_ID = 
+SLURM_ARRAY_TASK_COUNT = 
+SLURM_ARRAY_TASK_MAX = 
+SLURM_ARRAY_TASK_MIN = 
+SLURM_JOB_ACCOUNT = cdac
+SLURM_JOB_ID = 190078
+SLURM_JOB_NAME = naca0012_prof
+SLURM_JOB_NODELIST = cbcn0012
+SLURM_JOB_USER = samirs
+SLURM_JOB_UID = 80030
+SLURM_JOB_PARTITION = debug
+SLURM_TASK_PID = 2115996
+SLURM_SUBMIT_DIR = /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic
+SLURM_CPUS_ON_NODE = 48
+SLURM_NTASKS = 48
+SLURM_TASK_PID = 2115996
+==========================================
+endTime         300;
+writeInterval   1000;
+writeInterval   300;
+numberOfSubdomains 48;
+=== Building 320k mesh once ===
+=== Part 1: Decomposition Study ===
+method          scotch;
+=== Part 2: Intel MPI I_MPI_STATS=ipm (48 ranks, 300 iters) ===
+Parsed 0 MPI routines to /home/nsmapplication/samirs/IIT_KGP/case-studies/01-openfoam-naca0012-transonic/results/profiling/mpi_stats_summary.csv
+=== Part 3: Intel VTune 2024.2 Hotspots (-knob sampling-mode=sw, rank 0 of 48) ===
+Traceback (most recent call last):
+  File "<stdin>", line 18, in <module>
+IndexError: list index out of range

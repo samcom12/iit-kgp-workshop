@@ -1,0 +1,35 @@
+# Build artifacts and compiled binaries
+*.o
+*.obj
+*.mod
+*.so
+*.a
+build/
+bin/*
+!bin/.gitkeep
+
+# OpenFOAM transient parallel / VTK / profiling scratch
+processor*/
+VTK/
+postProcessing/*.vtk
+*.foam
+log.*
+!logs/*.log
+!logs/*.txt
+!logs/*.csv
+
+# Intel VTune / Advisor raw binary databases (keep exported text/csv reports!)
+vtune_*/
+advisor_*/
+r0*/
+e0*/
+*.vtune
+*.advixe
+
+# Python / temporary files
+__pycache__/
+*.pyc
+.tmp_*/
+*.tmp
+slurm-*.out
+config/

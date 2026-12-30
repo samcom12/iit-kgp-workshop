@@ -1,0 +1,38 @@
+Elapsed Time: 11.220s
+    CPU Time: 4.260s
+        Effective Time: 4.110s
+        Spin Time: 0.150s
+            MPI Busy Wait Time: 0.110s
+            Other: 0.040s
+        Overhead Time: 0s
+            Other: 0s
+    Total Thread Count: 2
+    Paused Time: 0s
+
+Top Hotspots
+Function                                      Module     CPU Time  % of CPU Time(%)
+--------------------------------------------  ---------  --------  ----------------
+open                                          libc.so.6    0.690s             16.2%
+CSysMatrix<double>::MatrixVectorProduct       SU2_CFD      0.440s             10.3%
+CSysMatrix<double>::ComputeILUPreconditioner  SU2_CFD      0.430s             10.1%
+CSysMatrix<double>::BuildILUPreconditioner    SU2_CFD      0.350s              8.2%
+CSysSolve<double>::ModGramSchmidt             SU2_CFD      0.340s              8.0%
+[Others]                                      N/A          2.010s             47.2%
+Effective CPU Utilization: 0.6%
+    Average Effective CPU Utilization: 0.302 out of 48
+Collection and Platform Info
+    Application Command Line: SU2_CFD "/home/nsmapplication/samirs/IIT_KGP/case-studies/03-su2-transonic-airfoil/results/profiling/_tmp_vtune_190005/jst_fgmres/jst_fgmres.cfg" 
+    Operating System: 5.14.0-570.17.1.el9_6.x86_64 \S Kernel \r on \m 
+    Computer Name: cbcn0012
+    Result Size: 7.3 MB 
+    Collection start time: 18:24:33 29/12/2026 UTC
+    Collection stop time: 18:24:44 29/12/2026 UTC
+    Collector Type: Driverless Perf per-process counting,User-mode sampling and tracing
+    CPU
+        Name: Intel(R) Xeon(R) Processor code named Cascadelake
+        Frequency: 2.394 GHz
+        Logical CPU Count: 48
+        LLC size: 37.5 MB 
+        Cache Allocation Technology
+            Level 2 capability: not detected
+            Level 3 capability: available
